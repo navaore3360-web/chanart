@@ -1,0 +1,407 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>מנגינות | CHANART</title>
+<meta name="description" content="מרחב המנגינות של CHANART: מנגינות לסרטונים בסגנונות שונים, עם נגן, הורדה וכפתור שמעתיק הנחיה מוכנה לצ׳אט.">
+<meta name="theme-color" content="#031A1F">
+<meta property="og:title" content="מרחב המנגינות של CHANART">
+<meta property="og:description" content="מנגינות לסרטונים בסגנונות שונים.">
+<meta property="og:image" content="https://navaore3360-web.github.io/chanart/brand/og.jpg">
+<link rel="canonical" href="https://navaore3360-web.github.io/chanart/melodies.html">
+<link rel="icon" type="image/png" href="brand/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Rubik:wght@300;400;600;700&family=Heebo:wght@400;500;600&family=Josefin+Sans:wght@300;400&display=swap">
+<style>
+/* Layout: like the fonts and colours pages. Each tune is a row with a play button; one player bar serves them all. */
+:root{--bg:#031A1F;--ink:#EAF6F8;--ink-2:#A9CBD2;--ink-3:#8DB3BB;--cyan:#19C3DC;--cyan-lt:#8FE6F0;--gold:#C79A4B;--gold-lt:#E2BC72;--line:rgba(143,230,240,.16);
+ --grad:linear-gradient(135deg,#19C3DC 0%,#8FE6F0 100%);--gold-grad:linear-gradient(90deg,#B88A3B,#E2BC72,#B88A3B);
+ --f-head:'Rubik','Segoe UI',Arial,sans-serif;--f-body:'Heebo','Segoe UI',Arial,sans-serif;--f-latin:'Josefin Sans','Segoe UI',Arial,sans-serif;--ease:cubic-bezier(.2,.7,.1,1);color-scheme:dark}
+*{box-sizing:border-box}
+html{background:var(--bg);scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--f-body);font-size:17px;line-height:1.7;overflow-x:clip}
+a{color:inherit}button{font:inherit;color:inherit}
+.wrap{max-width:1180px;margin:0 auto;padding-left:max(20px,env(safe-area-inset-left,0px));padding-right:max(20px,env(safe-area-inset-right,0px));position:relative;z-index:1}
+.skip{position:absolute;top:-60px;right:16px;background:var(--cyan);color:var(--bg);padding:10px 18px;border-radius:999px;z-index:300;text-decoration:none}.skip:focus{top:12px}
+:focus-visible{outline:3px solid #0E8FA6;outline-offset:3px;border-radius:8px}
+main:focus{outline:none}
+header.top{position:sticky;top:0;z-index:50;background:#F7F8F4;box-shadow:0 10px 30px -18px rgba(0,0,0,.6)}
+header.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-block:12px}
+header.top img{height:52px;width:auto;display:block}
+header.top .tops{display:flex;gap:22px}
+header.top .back{color:#06323B;font-weight:600;text-underline-offset:4px}
+
+.motif{position:absolute;left:0;top:0;width:min(1100px,90%);height:100%;pointer-events:none;-webkit-mask-image:linear-gradient(62deg,#000 0%,rgba(0,0,0,.6) 35%,transparent 80%);mask-image:linear-gradient(62deg,#000 0%,rgba(0,0,0,.6) 35%,transparent 80%);background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='40' height='80'%3E%3Cpath d='M0 80L40 0' stroke='%23ffffff' stroke-opacity='.15' stroke-width='1' fill='none'/%3E%3C/svg%3E")}
+.slide.light .motif{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='40' height='80'%3E%3Cpath d='M0 80L40 0' stroke='%2306323B' stroke-opacity='.28' stroke-width='1' fill='none'/%3E%3C/svg%3E")}
+.hero{position:relative;overflow:hidden;background:radial-gradient(ellipse at 8% 100%,#0C5A68 0%,#06323B 45%,#031A1F 100%)}
+.hero .wrap{padding-block:80px 72px;display:flex;flex-direction:column;align-items:center;text-align:center;gap:16px}
+.kicker{display:flex;align-items:center;gap:14px;color:var(--gold-lt);font-size:15px}
+.kicker::before,.kicker::after{content:"";width:34px;height:1px;background:var(--gold-grad)}
+h1,h2{font-family:var(--f-head);font-weight:300;margin:0;text-wrap:balance}
+h1{font-size:clamp(44px,7vw,92px);line-height:1.08}h1 b{font-weight:700;color:var(--cyan-lt)}
+.hero p{margin:0;color:var(--ink-2);font-size:19px;max-width:34em}
+.jump{display:flex;gap:10px;flex-wrap:wrap;justify-content:center;margin-top:14px}
+.jump a{text-decoration:none;border-radius:999px;padding:10px 20px;box-shadow:inset 0 0 0 1px rgba(143,230,240,.3);color:var(--ink);font-weight:500;transition:background .3s,color .3s}
+.jump a:hover{background:var(--grad);color:#062B33}
+
+.slide{position:relative;overflow:hidden;padding-block:84px;scroll-margin-top:76px;background:radial-gradient(ellipse at 8% 100%,#0A4752 0%,var(--bg) 58%)}
+.slide.light{--ink:#0F2A33;--ink-2:#4A6168;--ink-3:#4A6168;--line:rgba(6,50,59,.16);--cyan-lt:#0B6F82;background:radial-gradient(ellipse at 8% 100%,#CFEAEF 0%,#F7F8F4 58%);color:var(--ink)}
+.s-head{text-align:center;margin-bottom:38px}
+.s-head h2{font-size:clamp(34px,4.6vw,60px);line-height:1.12;color:var(--ink)}.s-head h2 b{font-weight:700;color:var(--cyan-lt)}
+.s-head p{margin:8px 0 0;color:var(--ink-2);font-size:18px}
+
+.find{max-width:560px;margin:30px auto 0;text-align:center}
+.find label{display:block;font-weight:600;margin-bottom:8px;color:var(--ink)}
+.find input{width:100%;box-sizing:border-box;min-height:56px;border:1.5px solid var(--cyan);border-radius:999px;background:rgba(2,15,18,.6);color:#fff;font:500 18px/1.3 var(--f-body);padding:10px 26px;text-align:right}
+.find input::placeholder{color:#A9CBD2;opacity:1}
+.find input::-webkit-search-cancel-button{cursor:pointer;filter:invert(1) brightness(2)}
+.find p{min-height:1.6em;margin:10px 0 0!important;font-size:16px;color:var(--ink-2)}
+.find[hidden],.pal[hidden],.slide[hidden],.jump[hidden]{display:none!important}
+.tunes{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px 24px;list-style:none;margin:0;padding:0}
+.tune{display:grid;grid-template-columns:auto minmax(0,1fr) auto;align-items:center;gap:16px;padding:16px 18px;border-radius:22px;border:1px solid var(--line);background:rgba(255,255,255,.045);transition:border-color .3s}
+.slide.light .tune{background:rgba(255,255,255,.6)}
+.tune.on{border-color:var(--cyan)}
+.pb{display:grid;place-items:center;width:56px;height:56px;border-radius:50%;border:0;cursor:pointer;background:var(--grad);color:#062B33;transition:transform .25s var(--ease);flex:none}
+.pb:hover{transform:scale(1.06)}
+.pb svg{width:24px;height:24px;fill:currentColor}.pb .pa,.playing .pb .pl{display:none}.playing .pb .pa{display:block}
+.tx{min-width:0}
+.tx h3{margin:0;font-family:var(--f-head);font-weight:600;font-size:20px;line-height:1.3;color:var(--ink)}
+.tx .nm{display:block;color:var(--cyan-lt);font-size:16px;line-height:1.45}
+.tx .me{display:block;color:var(--ink-2);font-size:15px;line-height:1.45}
+.act{display:flex;flex-direction:column;align-items:center;gap:4px}
+.copy{border:0;border-radius:999px;background:var(--grad);color:#062B33;font-weight:600;font-size:15px;min-width:96px;min-height:44px;padding:8px 18px;cursor:pointer;white-space:nowrap}
+.copy.ok{background:#06323B;color:#fff;box-shadow:inset 0 0 0 1.5px var(--cyan)}
+.dl{font-size:15px;color:var(--ink-2);text-underline-offset:4px;padding:6px 10px}
+.find[hidden],.tune[hidden],.slide[hidden],.jump[hidden],#bar[hidden]{display:none!important}
+#bar{position:fixed;inset:auto 0 0 0;z-index:110;background:#F7F8F4;color:#06323B;box-shadow:0 -14px 40px -18px rgba(0,0,0,.7);padding:12px max(20px,env(safe-area-inset-right,0px)) max(12px,env(safe-area-inset-bottom,0px)) max(20px,env(safe-area-inset-left,0px))}
+#bar .in{max-width:1140px;margin:0 auto;display:grid;grid-template-columns:auto minmax(0,220px) minmax(0,1fr) auto;align-items:center;gap:16px}
+#bar .pb{width:50px;height:50px}
+#bar .bt{min-width:0;line-height:1.35}#bar .bt b{display:block;font-family:var(--f-head);font-weight:600;font-size:17px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}#bar .bt span{font-size:15px;color:#3D5257}
+#bar .sk{display:flex;align-items:center;gap:10px;direction:ltr;font-size:15px;font-variant-numeric:tabular-nums}
+#bar input{flex:1;min-width:0;height:32px;accent-color:#0B6F82;cursor:pointer}
+#bar .x{width:44px;height:44px;border:0;border-radius:50%;background:#E3EAEA;color:#06323B;font-size:24px;line-height:1;cursor:pointer}
+html.has-bar body{padding-bottom:96px}
+html.has-bar #a11y-trigger{bottom:calc(max(12px,env(safe-area-inset-bottom,0px)) + 80px)!important}
+html.has-bar #a11y-panel{bottom:calc(max(12px,env(safe-area-inset-bottom,0px)) + 150px)!important;max-height:calc(100vh - 180px)}
+/* the host adds its badge at the bottom right (about 197x64): keep the player's controls clear of it */
+@media (min-width:761px){body:has(#nl-badge-frame) #bar{padding-right:216px}}
+@media (max-width:760px){body:has(#nl-badge-frame) #bar{padding-bottom:62px}html.has-bar body:has(#nl-badge-frame){padding-bottom:180px}
+html.has-bar body:has(#nl-badge-frame) #a11y-trigger{bottom:166px!important}html.has-bar body:has(#nl-badge-frame) #a11y-panel{bottom:234px!important;max-height:calc(100vh - 260px)}}
+/* the agent: a small chat in the hero */
+.ag{width:min(760px,100%);margin-top:18px;text-align:right;border-radius:28px;border:1px solid rgba(143,230,240,.3);background:rgba(2,15,18,.55);padding:22px}
+.ag h2{font-size:26px;line-height:1.3}.ag h2 b{font-weight:700;color:var(--cyan-lt)}
+.ag .top2{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:44px}
+.ag .new,.ag .ex button{border:0;border-radius:999px;background:none;box-shadow:inset 0 0 0 1px rgba(143,230,240,.35);color:var(--ink);font-size:16px;line-height:1.35;min-height:44px;padding:8px 18px;cursor:pointer;transition:background .3s,color .3s}
+.ag .new:hover,.ag .ex button:hover{background:var(--grad);color:#062B33}
+.hero .ag p{font-size:17px;max-width:none;color:var(--ink);overflow-wrap:anywhere}
+.log{display:flex;flex-direction:column;gap:14px;margin:12px 0 16px}
+.log .me2{align-self:flex-start;max-width:85%;background:var(--grad);color:#062B33;border-radius:20px 4px 20px 20px;padding:10px 18px}
+.hero .log .me2 p{color:#062B33}
+.log .tunes{grid-template-columns:1fr;gap:10px;max-width:none;margin:12px 0 0}
+.log .tune{background:rgba(255,255,255,.06)}
+.log .soft{color:var(--ink-2);font-size:16px}
+.ex{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:16px}
+.ask{display:flex;gap:10px}
+.ask input{flex:1;min-width:0;min-height:56px;border:1.5px solid var(--cyan);border-radius:999px;background:rgba(2,15,18,.6);color:#fff;font:500 18px/1.3 var(--f-body);padding:10px 24px}
+.ask input::placeholder{color:#A9CBD2;opacity:1}
+.ask button{border:0;border-radius:999px;background:var(--grad);color:#062B33;font-weight:600;font-size:17px;min-height:56px;padding:8px 26px;cursor:pointer;white-space:nowrap}
+.ask button[aria-disabled=true]{opacity:.55;cursor:default}
+.hero .ag .tiny{font-size:15px;color:var(--ink-2);margin-top:12px}
+.ag[hidden],.ex[hidden],.new[hidden]{display:none!important}
+@media (max-width:480px){.ag{padding:18px 14px;border-radius:22px}.ask{flex-direction:column}}
+.lic{text-align:center;padding:40px 0 48px;color:var(--ink-2)}.lic p{margin:0 auto;max-width:42em}
+@media (max-width:1060px){.tunes{grid-template-columns:1fr;max-width:680px;margin-inline:auto}}
+@media (max-width:760px){.hero .wrap{padding-block:52px 48px}.slide{padding-block:56px}
+#bar .in{grid-template-columns:auto minmax(0,1fr) auto;gap:4px 12px}#bar .sk{grid-column:1/-1;grid-row:2}html.has-bar body{padding-bottom:130px}
+html.has-bar #a11y-trigger{bottom:calc(max(12px,env(safe-area-inset-bottom,0px)) + 116px)!important}html.has-bar #a11y-panel{bottom:calc(max(12px,env(safe-area-inset-bottom,0px)) + 184px)!important;max-height:calc(100vh - 210px)}}
+@media (max-width:480px){.tune{grid-template-columns:auto minmax(0,1fr);padding:14px;gap:12px}.act{grid-column:1/-1;flex-direction:row;justify-content:space-between}.copy{flex:1}header.top .tops{gap:14px}}
+footer{background:#020F12;color:#A9CBD2;font-size:14px;border-top:1px solid rgba(143,230,240,.14)}
+footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;padding-block:26px 30px;padding-left:max(96px,env(safe-area-inset-left,0px))}
+#a11y-trigger{bottom:max(20px,env(safe-area-inset-bottom,0px))!important}
+#a11y-panel{bottom:calc(max(20px,env(safe-area-inset-bottom,0px)) + 72px)!important}
+/* ---------- accessibility preferences (user comfort tool: CSS classes on <html> only, never edits content) ---------- */
+#a11y-trigger{position:fixed;left:max(20px,env(safe-area-inset-left,0px));bottom:calc(max(20px,env(safe-area-inset-bottom,0px)) + 72px);z-index:120;width:58px;height:58px;border-radius:50%;border:0;cursor:pointer;background:linear-gradient(135deg,#19C3DC 0%,#8FE6F0 100%);color:#062B33;display:grid;place-items:center;box-shadow:0 0 0 3px #fff,0 10px 26px rgba(0,0,0,.45);transition:transform .25s}
+#a11y-trigger:hover{transform:scale(1.07)}
+#a11y-trigger:focus-visible{outline:3px solid #FFD84D;outline-offset:3px}
+#a11y-trigger svg{width:34px;height:34px}
+#a11y-panel{position:fixed;left:max(16px,env(safe-area-inset-left,0px));bottom:calc(max(20px,env(safe-area-inset-bottom,0px)) + 144px);z-index:121;width:min(380px,calc(100vw - 32px));max-height:calc(100vh - 120px);overflow:auto;background:#fff;color:#0F2A33;border-radius:20px;box-shadow:0 20px 60px rgba(0,0,0,.5);padding:18px;font-family:'Segoe UI',Arial,sans-serif;font-size:16px;line-height:1.5;direction:rtl}
+#a11y-panel[hidden]{display:none}
+#a11y-panel h2{font-family:'Segoe UI',Arial,sans-serif;font-size:20px;font-weight:700;margin:0;color:#0F2A33}
+#a11y-panel .a11y-head{display:flex;justify-content:space-between;align-items:center;margin-bottom:12px}
+#a11y-panel .a11y-close{width:40px;height:40px;border-radius:50%;border:0;background:#EEF2F3;color:#0F2A33;font-size:22px;cursor:pointer;line-height:1}
+#a11y-panel .a11y-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+#a11y-panel .a11y-opt{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;min-height:84px;padding:8px 6px;border-radius:14px;border:2px solid #D5DEE0;background:#F7F9F9;color:#0F2A33;font:600 13.5px/1.25 'Segoe UI',Arial,sans-serif;text-align:center;cursor:pointer}
+#a11y-panel .a11y-opt svg{width:26px;height:26px;flex:none}
+#a11y-panel .a11y-opt small{font-weight:400;font-size:12.5px;color:#3D5257}
+#a11y-panel .a11y-opt[aria-pressed="true"],#a11y-panel .a11y-opt.on{background:#0B6F82;border-color:#0B6F82;color:#fff}
+#a11y-panel .a11y-opt[aria-pressed="true"] small,#a11y-panel .a11y-opt.on small{color:#fff}
+#a11y-panel .a11y-opt:focus-visible,#a11y-panel .a11y-close:focus-visible,#a11y-panel .a11y-foot button:focus-visible{outline:3px solid #FFB000;outline-offset:2px}
+#a11y-panel .a11y-foot{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-top:14px;flex-wrap:wrap}
+#a11y-panel .a11y-foot button{border:0;border-radius:999px;padding:9px 16px;font:600 14px 'Segoe UI',Arial,sans-serif;cursor:pointer}
+#a11y-panel .a11y-reset{background:#0F2A33;color:#fff}
+#a11y-panel .a11y-statement{color:#0B6F82;text-decoration:underline;font:600 14px 'Segoe UI',Arial,sans-serif}
+#a11y-panel .a11y-note{margin:12px 0 0;font-size:12.5px;color:#3D5257}
+#a11y-panel .a11y-kbd{direction:ltr;unicode-bidi:isolate;font-family:Consolas,monospace;background:#EEF2F3;border-radius:4px;padding:0 4px}
+@media (max-width:420px){#a11y-panel .a11y-grid{grid-template-columns:repeat(2,1fr)}}
+.sr-only{position:absolute!important;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+
+/* the filters apply to the page, never to the accessibility controls themselves */
+html.a11y-contrast-high body > :not(.a11y-ui){filter:contrast(1.45) brightness(1.12)}
+html.a11y-contrast-invert body > :not(.a11y-ui){filter:invert(1) hue-rotate(180deg)}
+html.a11y-contrast-mono body > :not(.a11y-ui){filter:grayscale(1)}
+html.a11y-contrast-high{--ink-2:#FFFFFF;--ink-3:#E6F3F5}
+html.a11y-text-115 :is(main,footer,header.top){zoom:1.15}
+html.a11y-text-130 :is(main,footer,header.top){zoom:1.3}
+html.a11y-text-150 :is(main,footer,header.top){zoom:1.5}
+html.a11y-lines-16 :is(main,footer,header) :is(p,li,h1,h2,h3,a,span,button){line-height:1.6!important}
+html.a11y-lines-20 :is(main,footer,header) :is(p,li,h1,h2,h3,a,span,button){line-height:2!important}
+html.a11y-font :is(main,footer,header,dialog) *{font-family:Arial,'Segoe UI',Tahoma,sans-serif!important;letter-spacing:normal!important}
+html.a11y-links :is(main,footer,header,dialog) :is(a,button.link){text-decoration:underline!important;text-underline-offset:4px;outline:2px solid #FFD84D!important;outline-offset:2px}
+html.a11y-headings :is(main,dialog) :is(h1,h2,h3){outline:3px dashed #FFD84D;outline-offset:6px}
+html.a11y-cursor-big .cursor,html.a11y-cursor-big .cursor-dot,html.a11y-cursor-black .cursor,html.a11y-cursor-black .cursor-dot{display:none!important}
+html.a11y-cursor-big,html.a11y-cursor-big *{cursor:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='48' height='48' viewBox='0 0 24 24'%3E%3Cpath d='M4 2l15 11-7 1 4 8-3 1-4-8-5 5z' fill='%23000' stroke='%23fff' stroke-width='1.4' stroke-linejoin='round'/%3E%3C/svg%3E") 4 2,auto!important}
+html.a11y-cursor-black:not(.a11y-cursor-big),html.a11y-cursor-black:not(.a11y-cursor-big) *{cursor:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='26' height='26' viewBox='0 0 24 24'%3E%3Cpath d='M4 2l15 11-7 1 4 8-3 1-4-8-5 5z' fill='%23000' stroke='%23fff' stroke-width='1.4' stroke-linejoin='round'/%3E%3C/svg%3E") 2 1,auto!important}
+html.a11y-reduce-motion *,html.a11y-reduce-motion *::before,html.a11y-reduce-motion *::after{animation:none!important;transition:none!important}
+html.a11y-reduce-motion .w > span{transform:none!important}
+html.a11y-reduce-motion :is(.fadeup,.reveal){opacity:1!important;transform:none!important}
+html.a11y-reduce-motion :is(h1 .hl path,.ring circle,.steps svg.connector path){stroke-dashoffset:0!important}
+html.a11y-reduce-motion :is(.phones,.card .frame,.magnetic,.magnetic .in){transform:none!important}
+html.a11y-reduce-motion .stroke{translate:none!important}
+html.a11y-reduce-motion :is(.cursor,.cursor-dot,#field){display:none!important}
+html.a11y-reduce-motion #intro{display:none!important}
+@media print{html[class*="a11y-"] body > *{filter:none!important;zoom:1!important}.a11y-ui{display:none!important}}
+
+/* the readable-font option must not replace the specimens themselves */
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+<script>
+(function(){try{var p=JSON.parse(localStorage.getItem('chanart_a11y_prefs_v1')||'null');if(p&&p.version===1){var c=document.documentElement.classList;[115,130,150].forEach(function(n){c.toggle('a11y-text-'+n,p.textSize===n)});['high','invert','mono'].forEach(function(n){c.toggle('a11y-contrast-'+n,p.contrast===n)});c.toggle('a11y-lines-16',p.lines==='16');c.toggle('a11y-lines-20',p.lines==='20');c.toggle('a11y-font',!!p.font);c.toggle('a11y-links',!!p.links);c.toggle('a11y-headings',!!p.headings);c.toggle('a11y-reduce-motion',!!p.reduceMotion);c.toggle('a11y-cursor-black',!!p.cursorBlack);c.toggle('a11y-cursor-big',!!p.cursorBig);}}catch(e){}})();
+</script>
+</head>
+<body>
+<a class="skip" href="#main-content">דלג לתוכן הראשי</a>
+<header class="top"><div class="wrap"><a href="./" aria-label="CHANART, לדף הבית"><img src="brand/logo-color.png" alt="CHANaiRT" width="1045" height="652"></a><nav class="tops" aria-label="מרחבים באתר"><a class="back" href="fonts.html">לפונטים</a><a class="back" href="colors.html">לצבעים</a><a class="back" href="videos.html">לסרטונים</a></nav></div></header>
+<main id="main-content" tabindex="-1">
+<section class="hero"><div class="motif" aria-hidden="true"></div><div class="wrap">
+  <span class="kicker">CHANART</span>
+  <h1>מרחב <b>המנגינות</b></h1>
+  <p>מנגינות לסרטונים, בלי מילים. אפשר לתאר מה מחפשים או לבחור מהרשימה, ו"העתקה" מעתיקה את השם עם הנחיה מוכנה לצ׳אט.</p>
+  <section class="ag" id="agent" aria-labelledby="agh" hidden>
+    <div class="top2"><h2 id="agh">מצאו לי <b>מנגינה</b></h2><button class="new" id="agnew" type="button" hidden>שיחה חדשה</button></div>
+    <div class="log" id="aglog" role="log" aria-live="polite"><div><p>ספרו לי לְמה צריך מנגינה: מה קורה בסרטון ואיזו הרגשה צריכה להיות. אבחר לכם שלוש מהרשימה.</p></div></div>
+    <div class="ex" id="agex"><button type="button">סרטון יום הולדת מרגש לסבתא</button><button type="button">פתיחה מותחת לחדר בריחה</button><button type="button">רקע שקט לקריינות</button></div>
+    <form class="ask" id="agf"><input id="agq" type="text" maxlength="300" autocomplete="off" aria-label="מה מחפשים" placeholder="למשל: טיול משפחתי בים"><button id="agb" type="submit">שליחה</button></form>
+    <p class="tiny">החיפוש הוא לפי המילים שכתבתם ולפי תיאור המנגינות.</p>
+  </section>
+  <form class="find" id="find" role="search" hidden>
+    <label for="q">חיפוש מנגינה</label>
+    <input id="q" type="search" autocomplete="off" spellcheck="false" aria-describedby="qn" placeholder="סגנון, כלי נגינה או שם">
+    <p id="qn" role="status"></p>
+  </form>
+  <nav class="jump" id="jump" aria-label="סגנונות המנגינות"></nav>
+</div></section>
+<div id="groups"><noscript><p style="padding:40px;text-align:center">כדי לראות את המנגינות צריך להפעיל JavaScript בדפדפן.</p></noscript></div>
+<section class="lic wrap" aria-label="קרדיט"><p>המנגינות של <span dir="ltr">Kevin MacLeod</span>, ברישיון <a href="https://creativecommons.org/licenses/by/4.0/deed.he" target="_blank" rel="noopener">CC BY 4.0</a>. מותר להשתמש בהן גם בסרטון מסחרי, וחובה לכתוב קרדיט. נוסח הקרדיט כבר נמצא בתוך ההעתקה.</p></section>
+</main>
+<footer><div class="wrap"><span>CHANART · אומנות שפוגשת בינה</span><a href="tunes/CREDITS.txt">קרדיט ורישיון למנגינות</a><a href="accessibility.html">הצהרת נגישות</a></div></footer>
+<div id="bar" role="region" aria-label="נגן" hidden><div class="in"><button class="pb" id="bp" type="button" aria-label="ניגון"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="pl" d="M7 4.5v15l12.5-7.5z"/><path class="pa" d="M6 5h4.2v14H6zM13.8 5H18v14h-4.2z"/></svg></button><div class="bt"><b id="bn"></b><span id="bs" dir="ltr"></span></div><div class="sk"><span id="t1">0:00</span><input id="sk" type="range" min="0" max="100" step="1" value="0" aria-label="מיקום במנגינה"><span id="t2">0:00</span></div><button class="x" id="bx" type="button" aria-label="סגירת הנגן">×</button></div></div>
+<div id="copyLive" class="sr-only" role="status" aria-live="polite"></div>
+<button id="a11y-trigger" class="a11y-ui" type="button" aria-expanded="false" aria-controls="a11y-panel" aria-keyshortcuts="Alt+A" aria-label="תפריט נגישות (Alt+A)">
+  <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="4.2" r="2" fill="currentColor"/><path d="M5 8.2c2.3.7 4.6 1 7 1s4.7-.3 7-1M12 9.2v4.6M12 13.8l-3 6.4M12 13.8l3 6.4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+</button>
+<div id="a11y-panel" class="a11y-ui" role="dialog" aria-modal="false" aria-labelledby="a11y-title" hidden>
+  <div class="a11y-head">
+    <h2 id="a11y-title">התאמות נגישות</h2>
+    <button class="a11y-close" type="button" aria-label="סגירת תפריט הנגישות">×</button>
+  </div>
+  <div class="a11y-grid">
+    <button class="a11y-opt" type="button" data-cycle="textSize"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 19L8 5h1l5 14M5 14h7M15 19l3-8 3 8M16 16h4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>גודל טקסט<small></small></button>
+    <button class="a11y-opt" type="button" data-cycle="contrast"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M12 3a9 9 0 0 1 0 18z" fill="currentColor"/></svg>ניגודיות<small></small></button>
+    <button class="a11y-opt" type="button" data-cycle="lines"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 6h10M10 12h10M10 18h10M4 4v16M2 6l2-2 2 2M2 18l2 2 2-2" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>ריווח שורות<small></small></button>
+    <button class="a11y-opt" type="button" data-toggle="font" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19L11 5h2l6 14M8 14h8" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>גופן קריא</button>
+    <button class="a11y-opt" type="button" data-toggle="links" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>הדגשת קישורים</button>
+    <button class="a11y-opt" type="button" data-toggle="headings" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5v14M14 5v14M5 12h9M18 9l2-1v11" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>הדגשת כותרות</button>
+    <button class="a11y-opt" type="button" data-toggle="reduceMotion" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M10 8v8M14 8v8" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>עצירת אנימציות</button>
+    <button class="a11y-opt" type="button" data-toggle="cursorBlack" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3l13 10-6 1 3 7-2.5 1-3-7-4.5 4z" fill="currentColor"/></svg>סמן שחור</button>
+    <button class="a11y-opt" type="button" data-toggle="cursorBig" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 1l17 13-8 1.3 4 8.7-3.2 1.3-4-8.7L3 22z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg>סמן גדול</button>
+  </div>
+  <div class="a11y-foot">
+    <button class="a11y-reset" type="button">איפוס הכל</button>
+    <a class="a11y-statement" href="accessibility.html">הצהרת נגישות</a>
+  </div>
+  <p class="a11y-note">אפשר לפתוח ולסגור את התפריט בכל מקום באתר בקיצור <span class="a11y-kbd">Alt+A</span>. ההתאמות נשמרות בדפדפן שלכם.</p>
+</div>
+<div id="a11y-live" class="a11y-ui sr-only" role="status" aria-live="polite"></div>
+<script>
+/* accessibility preferences: toggles CSS classes on <html> only; never rewrites page content */
+(() => {
+  const KEY = 'chanart_a11y_prefs_v1', root = document.documentElement;
+  const DEF = {version: 1, textSize: 100, contrast: 'off', lines: 'normal', font: false, links: false, headings: false, reduceMotion: false, cursorBlack: false, cursorBig: false};
+  const CYCLES = {
+    textSize: {values: [100, 115, 130, 150], label: v => v + '%', name: 'גודל טקסט'},
+    contrast: {values: ['off', 'high', 'invert', 'mono'], label: v => ({off: 'רגילה', high: 'גבוהה', invert: 'הפוכה', mono: 'שחור-לבן'})[v], name: 'ניגודיות'},
+    lines: {values: ['normal', '16', '20'], label: v => ({normal: 'רגיל', 16: 'מרווח', 20: 'מרווח מאוד'})[v], name: 'ריווח שורות'}
+  };
+  const NAMES = {font: 'גופן קריא', links: 'הדגשת קישורים', headings: 'הדגשת כותרות', reduceMotion: 'עצירת אנימציות', cursorBlack: 'סמן שחור', cursorBig: 'סמן גדול'};
+  let p = Object.assign({}, DEF);
+  try { const s = JSON.parse(localStorage.getItem(KEY) || 'null'); if (s && s.version === 1) p = Object.assign({}, DEF, s); } catch (e) {}
+  const apply = () => {
+    const c = root.classList;
+    [115, 130, 150].forEach(n => c.toggle('a11y-text-' + n, p.textSize === n));
+    ['high', 'invert', 'mono'].forEach(n => c.toggle('a11y-contrast-' + n, p.contrast === n));
+    c.toggle('a11y-lines-16', p.lines === '16'); c.toggle('a11y-lines-20', p.lines === '20');
+    c.toggle('a11y-font', p.font); c.toggle('a11y-links', p.links); c.toggle('a11y-headings', p.headings);
+    c.toggle('a11y-reduce-motion', p.reduceMotion); c.toggle('a11y-cursor-black', p.cursorBlack); c.toggle('a11y-cursor-big', p.cursorBig);
+  };
+  const save = () => { try { localStorage.setItem(KEY, JSON.stringify(p)); } catch (e) {} };
+  const trigger = document.getElementById('a11y-trigger'), panel = document.getElementById('a11y-panel'), live = document.getElementById('a11y-live');
+  const say = t => { live.textContent = ''; setTimeout(() => live.textContent = t, 30); };
+  const render = () => {
+    panel.querySelectorAll('[data-cycle]').forEach(b => {
+      const k = b.dataset.cycle, cfg = CYCLES[k], v = cfg.label(p[k]);
+      b.querySelector('small').textContent = v;
+      b.classList.toggle('on', p[k] !== DEF[k]);
+      b.setAttribute('aria-label', cfg.name + ': ' + v);
+    });
+    panel.querySelectorAll('[data-toggle]').forEach(b => b.setAttribute('aria-pressed', String(!!p[b.dataset.toggle])));
+  };
+  const open = () => { panel.hidden = false; trigger.setAttribute('aria-expanded', 'true'); panel.querySelector('.a11y-opt').focus(); };
+  const close = (back = true) => { panel.hidden = true; trigger.setAttribute('aria-expanded', 'false'); if (back) trigger.focus(); };
+  const toggle = () => panel.hidden ? open() : close();
+  trigger.addEventListener('click', toggle);
+  panel.querySelector('.a11y-close').addEventListener('click', () => close());
+  panel.addEventListener('keydown', e => { if (e.key === 'Escape') { e.stopPropagation(); close(); } });
+  document.addEventListener('keydown', e => { if (e.altKey && !e.ctrlKey && !e.metaKey && !e.shiftKey && e.code === 'KeyA') { e.preventDefault(); toggle(); } });
+  document.addEventListener('pointerdown', e => { if (!panel.hidden && !panel.contains(e.target) && !trigger.contains(e.target)) close(false); });
+  panel.querySelectorAll('[data-cycle]').forEach(b => b.addEventListener('click', () => {
+    const k = b.dataset.cycle, vals = CYCLES[k].values; p[k] = vals[(vals.indexOf(p[k]) + 1) % vals.length];
+    apply(); save(); render(); say(CYCLES[k].name + ': ' + CYCLES[k].label(p[k]));
+  }));
+  panel.querySelectorAll('[data-toggle]').forEach(b => b.addEventListener('click', () => {
+    const k = b.dataset.toggle; p[k] = !p[k];
+    apply(); save(); render(); say(NAMES[k] + (p[k] ? ' הופעל' : ' כובה'));
+  }));
+  panel.querySelector('.a11y-reset').addEventListener('click', () => { p = Object.assign({}, DEF); apply(); save(); render(); say('כל התאמות הנגישות אופסו'); });
+  apply(); render();
+})();
+</script>
+
+<script>
+(() => {
+  const $ = s => document.querySelector(s), el = (t, c, x) => { const e = document.createElement(t); if (c) e.className = c; if (x != null) e.textContent = x; return e; };
+  const SITE = 'https://navaore3360-web.github.io/chanart/', ICON = '<svg viewBox="0 0 24 24" aria-hidden="true"><path class="pl" d="M7 4.5v15l12.5-7.5z"/><path class="pa" d="M6 5h4.2v14H6zM13.8 5H18v14h-4.2z"/></svg>';
+  const mmss = s => Math.floor(s / 60) + ':' + String(Math.floor(s % 60)).padStart(2, '0');
+  const credit = t => '"' + t.name + '" Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0 License\nhttp://creativecommons.org/licenses/by/4.0/';
+  const prompt = (t, g) => ['המנגינה: "' + t.name + '" (' + t.nick + '), של Kevin MacLeod.',
+    'סגנון: ' + g + '. אורך: ' + mmss(t.sec) + (t.bpm ? '. קצב: ' + t.bpm + ' BPM' : '') + '. מתאימה ל: ' + t.use + '.',
+    'קובץ להורדה: ' + SITE + 'tunes/' + t.slug + '.m4a', 'הקובץ המקורי, באיכות מלאה: ' + t.orig, '',
+    'אני רוצה להשתמש במנגינה הזאת בסרטון שלי. ככה עושים את זה:',
+    '1. אם יש לך גישה למחשב שלי: חפש את הקובץ "' + t.name + '.mp3" בתיקייה "מנגינות CHANART" שבתיקיית ההורדות, והשתמש בו ישירות.',
+    '2. אם הקובץ לא נמצא, או שאין לך גישה למחשב: הורד אותו מהקישור למעלה. אם אי אפשר להוריד אצלך, תן לי את הקישור ותדריך אותי איך להוריד ולצרף לך את הקובץ.',
+    '3. אל תחליף אותה במנגינה אחרת בלי לומר לי.',
+    '4. התאם את האורך לסרטון, עם כניסה ויציאה הדרגתיות. אם יש קריינות, המנגינה צריכה להיות שקטה ממנה.',
+    '5. חובה לכתוב קרדיט בסוף הסרטון או בתיאור שלו, בדיוק כך:', credit(t)].join('\n');
+  async function copy(t, g, btn) {
+    const text = prompt(t, g); let ok = false;
+    try { await navigator.clipboard.writeText(text); ok = true; } catch (e) {
+      const a = el('textarea'); a.value = text; a.style.cssText = 'position:fixed;opacity:0'; document.body.append(a); a.select();
+      try { ok = document.execCommand('copy'); } catch (e2) {} a.remove(); btn.focus();
+    }
+    btn.textContent = ok ? 'הועתק ✓' : 'לא הועתק'; btn.classList.toggle('ok', ok);
+    $('#copyLive').textContent = ok ? 'המנגינה ' + t.name + ' וההנחיה לצ׳אט הועתקו' : 'ההעתקה לא הצליחה. שם המנגינה: ' + t.name;
+    clearTimeout(btn._t); btn._t = setTimeout(() => { btn.textContent = 'העתקה'; btn.classList.remove('ok'); }, 1600);
+  }
+  /* one audio element for the whole page: starting a tune always stops the previous one */
+  const au = new Audio(), bar = $('#bar'), sk = $('#sk'); au.preload = 'none'; let cur = null, drag = false;
+  const paint = () => {
+    const on = !!cur && !au.paused;
+    document.querySelectorAll('.tune').forEach(li => { const me = !!cur && li._t === cur._t; li.classList.toggle('on', me); li.classList.toggle('playing', me && on); li.querySelector('.pb').setAttribute('aria-label', (me && on ? 'עצירת ' : 'ניגון ') + li._t.name + ', ' + li._t.nick); });
+    bar.classList.toggle('playing', on); $('#bp').setAttribute('aria-label', on ? 'עצירה' : 'ניגון');
+  };
+  const start = () => au.play().catch(e => { if (e.name === 'AbortError') return; $('#bs').textContent = ''; $('#bn').textContent = 'המנגינה לא נטענה. אפשר לנסות שוב.'; paint(); });
+  function toggle(li) {
+    if (!cur || cur._t !== li._t) {
+      cur = li; const t = li._t; au.src = 'tunes/' + t.slug + '.m4a'; $('#bn').textContent = t.nick; $('#bs').textContent = t.name;
+      sk.max = Math.floor(t.sec); sk.value = 0; $('#t1').textContent = '0:00'; $('#t2').textContent = mmss(t.sec); bar.hidden = false; document.documentElement.classList.add('has-bar'); start();
+    } else if (au.paused) { $('#bn').textContent = li._t.nick; $('#bs').textContent = li._t.name; if (au.error) au.load(); start(); } else au.pause();
+  }
+  ['play', 'pause', 'ended'].forEach(e => au.addEventListener(e, paint));
+  au.addEventListener('timeupdate', () => { if (drag) return; sk.value = Math.floor(au.currentTime); $('#t1').textContent = mmss(au.currentTime); sk.setAttribute('aria-valuetext', mmss(au.currentTime) + ' מתוך ' + $('#t2').textContent); });
+  sk.addEventListener('input', () => { drag = true; $('#t1').textContent = mmss(+sk.value); });
+  sk.addEventListener('change', () => { au.currentTime = +sk.value; drag = false; });
+  $('#bp').onclick = () => cur && toggle(cur);
+  $('#bx').onclick = () => { const b = cur && cur.querySelector('.pb'); au.pause(); cur = null; paint(); bar.hidden = true; document.documentElement.classList.remove('has-bar'); if (b) b.focus({preventScroll: true}); };
+  function row(t, g, about) {
+    const li = el('li', 'tune'), pb = el('button', 'pb'), tx = el('div', 'tx'), nm = el('span', 'nm'), n = el('bdi', '', t.name), act = el('div', 'act'), c = el('button', 'copy', 'העתקה'), d = el('a', 'dl', 'הורדה');
+    li._t = t; li._hay = [t.name, t.nick, t.use, t.inst, g, about].join(' '); pb.type = c.type = 'button'; pb.innerHTML = ICON; pb.setAttribute('aria-label', 'ניגון ' + t.name + ', ' + t.nick); pb.onclick = () => toggle(li);
+    n.dir = 'ltr'; n.lang = 'en'; nm.append(n, ' · ' + mmss(t.sec)); tx.append(el('h3', '', t.nick), nm, el('span', 'me', t.use));
+    c.setAttribute('aria-label', 'העתקת ' + t.name + ' עם הנחיה לצ׳אט'); c.onclick = () => copy(t, g, c);
+    d.href = 'tunes/' + t.slug + '.m4a'; d.download = t.name + '.m4a'; d.setAttribute('aria-label', 'הורדת ' + t.name); act.append(c, d); li.append(pb, tx, act); return li;
+  }
+  /* the agent: asks our own server function (an AI that knows the list). If it can't answer, a keyword search in the page steps in. */
+  const HINTS = [[/מתח|מותח|דרמ|טריילר|מרדף|פעולה|בריחה|משימה/, 'drama', 3], [/בלש|תעלומ|חיד|מסתור|סוד|מוזר|קסם|קסומ|בריחה/, 'mystery', 2], [/מרגש|אהב|סבת|סבא|געגוע|תודה|זיכר|פריד|אמא|אבא|נוגע/, 'heart', 3], [/רגוע|שקט|קריינות|לימוד|טבע|נוף|נינוח|תפיל|הרפי/, 'calm', 3],
+    [/ילד|גן |מועדון|משחק|מצחיק|הומור|בדיח|שטות|חידון/, 'kids', 3], [/שמח|יום הולדת|חגיג|מסיב|טיול|קיץ|משפח|ים(?= |$)|כיף|קליל/, 'happy', 2], [/חתונ|כליזמר|חסיד|יהוד|תנ״?ך|תנך|עתיק|מדבר|ריקוד|חנוכ|פורים|התוועד/, 'folk', 3],
+    [/גיבור|ניצחון|נצחון|אפי|הכרז|חגיגי|ענק|סיום/, 'epic', 2], [/עסק|שיווק|מוצר|טכנולוג|קורס|בינה|השק|פרסומ|אפליקצ| ai/, 'tech', 3], [/אוכל|מסעד|אירוח|ערב|ג׳אז|גאז|אלגנט|מלון/, 'jazz', 3]];
+  const AI = false;
+  function agent(d, norm) {
+    const box = $('#agent'), log = $('#aglog'), q = $('#agq'), btn = $('#agb'), ex = $('#agex'), first = log.firstElementChild, name = {}, about = {}; let chat = [], busy = false, turn = 0;
+    d.groups.forEach(g => { name[g.id] = g.thin + ' ' + g.bold; about[g.id] = g.desc; });
+    const smooth = () => matchMedia('(prefers-reduced-motion:reduce)').matches || document.documentElement.classList.contains('a11y-reduce-motion') ? 'auto' : 'smooth';
+    const say = (text, mine) => { const b = el('div', mine ? 'me2' : ''); b.append(el('p', '', text)); log.append(b); return b; };
+    const local = text => {
+      const s = ' ' + text.toLowerCase() + ' ', words = norm(text).split(' ').filter(w => w.length > 2), used = new Set(chat.flatMap(m => m.slugs || []));
+      return d.tunes.map((t, i) => { let n = 0; HINTS.forEach(h => { if (h[1] === t.group && h[0].test(s)) n += h[2]; });
+        const hay = norm([t.name, t.nick, t.use, t.inst].join(' ')); words.forEach(w => { if (hay.includes(w) || (w.length > 3 && /^[ולבהמש]/.test(w) && hay.includes(w.slice(1)))) n += 2; });
+        return {t, n: used.has(t.slug) ? 0 : n, i}; }).filter(x => x.n).sort((a, b) => b.n - a.n || a.i - b.i).slice(0, 3).map(x => ({slug: x.t.slug, why: 'מתאימה ל: ' + x.t.use}));
+    };
+    async function send(text) {
+      text = text.trim(); if (!text || busy) return; busy = true; const mine = ++turn; btn.setAttribute('aria-disabled', 'true'); ex.hidden = true; $('#agnew').hidden = false; q.value = '';
+      const asked = say(text, true), wait = say('מחפש מנגינה מתאימה…'); wait.firstChild.className = 'soft'; chat.push({role: 'user', text}); let a = null;
+      try {
+        const r = !AI ? {} : await fetch('/api/melody-agent', {method: 'POST', headers: {'content-type': 'application/json'}, signal: AbortSignal.timeout(45000),
+          body: JSON.stringify({messages: chat.slice(-9).map(m => ({role: m.role, text: m.text + (m.slugs && m.slugs.length ? ' [הוצעו: ' + m.slugs.join(', ') + ']' : '')}))})});
+        if (r.ok) { a = await r.json(); if (typeof a.reply !== 'string' || !Array.isArray(a.picks)) a = null; }
+      } catch (e) {}
+      if (mine !== turn) return; /* a new chat was started meanwhile */
+      if (!a) { const picks = local(text); a = {picks, reply: picks.length ? 'אלה המנגינות הקרובות ביותר למילים שכתבתם:' : 'לא מצאתי לפי המילים האלה. אפשר לנסות מילה כמו "רגוע", "שמח" או "מתח".'}; }
+      const T = a.picks.map(p => ({t: d.tunes.find(t => t.slug === p.slug), why: p.why})).filter(x => x.t); wait.remove(); const b = say(a.reply);
+      if (T.length) { const ul = el('ul', 'tunes'); T.forEach(x => { const li = row(x.t, name[x.t.group], about[x.t.group]); li.querySelector('.me').textContent = x.why; ul.append(li); }); b.append(ul); paint(); }
+      chat.push({role: 'assistant', text: a.reply, slugs: T.map(x => x.t.slug)}); busy = false; btn.removeAttribute('aria-disabled');
+      asked.style.scrollMarginTop = '90px'; asked.scrollIntoView({block: 'start', behavior: smooth()});
+    }
+    $('#agf').onsubmit = e => { e.preventDefault(); send(q.value); };
+    ex.querySelectorAll('button').forEach(b => b.onclick = () => { q.focus({preventScroll: true}); send(b.textContent); });
+    $('#agnew').onclick = () => { turn++; busy = false; btn.removeAttribute('aria-disabled'); chat = []; if (cur && log.contains(cur)) $('#bx').click(); log.replaceChildren(first); ex.hidden = false; $('#agnew').hidden = true; q.focus({preventScroll: true}); };
+    box.hidden = false;
+  }
+  fetch('melodies.json', {cache: 'no-cache'}).then(r => r.json()).then(d => {
+    d.groups.forEach((g, i) => {
+      const T = d.tunes.filter(t => t.group === g.id); if (!T.length) return; const G = g.thin + ' ' + g.bold;
+      const j = el('a', '', G); j.href = '#' + g.id; $('#jump').append(j);
+      const sec = el('section', 'slide' + (i % 2 ? '' : ' light')); sec.id = g.id; sec.setAttribute('aria-labelledby', g.id + '-h');
+      const m = el('div', 'motif'); m.setAttribute('aria-hidden', 'true');
+      const w = el('div', 'wrap'), h = el('div', 's-head'), h2 = el('h2', '', g.thin + ' '); h2.id = g.id + '-h'; h2.append(el('b', '', g.bold)); h.append(h2, el('p', '', g.desc));
+      const ul = el('ul', 'tunes'); T.forEach(t => ul.append(row(t, G, g.desc))); w.append(h, ul); sec.append(m, w); $('#groups').append(sec);
+    });
+    const norm = x => x.toLowerCase().replace(/["'״׳”“’‘`.]/g, '').replace(/[־\-]/g, ' ').replace(/\s+/g, ' ').trim();
+    const q = $('#q'), note = $('#qn');
+    q.addEventListener('input', () => {
+      const words = norm(q.value).split(' ').filter(Boolean); let n = 0;
+      document.querySelectorAll('#groups .slide').forEach(sec => {
+        let any = 0; sec.querySelectorAll('.tune').forEach(li => { const hay = norm(li._hay), hit = words.every(w => hay.includes(w)); li.hidden = !hit; if (hit) any++; });
+        sec.hidden = !any; n += any;
+      });
+      $('#jump').hidden = !!words.length;
+      note.textContent = !words.length ? '' : n === 0 ? 'לא נמצאו מנגינות כאלה. אפשר לנסות מילה אחרת.' : n === 1 ? 'נמצאה מנגינה אחת' : 'נמצאו ' + n + ' מנגינות';
+    });
+    $('#find').onsubmit = e => { e.preventDefault(); const t = document.querySelector('#groups .slide:not([hidden])'); if (q.value.trim() && t) t.scrollIntoView(); };
+    $('#find').hidden = false;
+    agent(d, norm);
+    const k = document.getElementById(location.hash.slice(1)); if (k) k.scrollIntoView();
+  }).catch(() => { $('#groups').append(el('p', '', 'לא הצלחנו לטעון את המנגינות. כדאי לרענן את הדף.')); });
+})();
+</script>
+</body>
+</html>

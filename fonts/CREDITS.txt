@@ -1,0 +1,175 @@
+﻿פונטים חופשיים בדף הפונטים של CHANART: יוצרים, רישיונות ומקור
+
+הפונטים מוצגים כאן ללא שינוי. הרישיונות המלאים נמצאים בתיקייה fonts/licenses ובמקור.
+הפונטים 4Q נוצרו במסגרת פרויקט מגילות מדבר יהודה, אוניברסיטת חיפה.
+The fonts are unmodified. Full licence texts and source files are at the links below.
+Collection: https://github.com/aharonium/fonts
+
+Refoyl
+  Refoyl Finkl (GPL+FE)
+  https://github.com/aharonium/fonts/tree/master/Fonts/Hebrew%20Letters%20only/Refoyl%20Finkl%20%28GPL%2BFE%29/refoyl
+Nachlaot
+  Refoyl Finkl (GPL+FE)
+  https://github.com/aharonium/fonts/tree/master/Fonts/Hebrew%20Letters%20only/Refoyl%20Finkl%20%28GPL%2BFE%29/nachlaot
+Miri
+  Elad Mordechai Mizrahi (GPL and OFL) / miri (OFL)
+  https://github.com/aharonium/fonts/tree/master/Fonts/Hebrew%20Letters%20only/Elad%20Mordechai%20Mizrahi%20%28GPL%20and%20OFL%29/miri%20%28OFL%29
+Nesher Katon
+  Isaac Gantwerk Mayer (OFL)
+  https://github.com/aharonium/fonts/tree/master/Fonts/Hebrew%20Letters%20only/Isaac%20Gantwerk%20Mayer%20%28OFL%29/Nesher%20Katon
+Mashkit
+  Refoyl Finkl (GPL+FE)
+  https://github.com/aharonium/fonts/tree/master/Fonts/Hebrew%20Letters%20with%20Vowels%20%28no%20cantillation%29/Refoyl%20Finkl%20%28GPL%2BFE%29/Mashkit
+Meldo Solitreo
+  Nathan Gross (OFL)
+  https://github.com/aharonium/fonts/tree/master/Fonts/Hebrew%20Letters%20with%20Vowels%20%28no%20cantillation%29/Nathan%20Gross%20%28OFL%29/MeldoSolitreo
+Shmulik CLM
+  Culmus Project (GPL and GPL+FE) / Yoram Gnat (GPL+FE)
+  https://github.com/aharonium/fonts/tree/master/Fonts/Hebrew%20Letters%20with%20Vowels%20%28no%20cantillation%29/Culmus%20Project%20%28GPL%20and%20GPL%2BFE%29/Yoram%20Gnat%20%28GPL%2BFE%29/Shmulik%20CLM
+Makabi YG
+  Culmus Project (GPL and GPL+FE) / Yoram Gnat (GPL+FE)
+  https://github.com/aharonium/fonts/tree/master/Fonts/Hebrew%20Letters%20with%20Vowels%20%28no%20cantillation%29/Culmus%20Project%20%28GPL%20and%20GPL%2BFE%29/Yoram%20Gnat%20%28GPL%2BFE%29/Makabi%20YG%20%28Isaiah%20Scroll%2C%20modernized%29
+Anka CLM
+  Culmus Project (GPL and GPL+FE) / Maxim Iorsh (GPL)
+  https://github.com/aharonium/fonts/tree/master/Fonts/Hebrew%20Letters%20only/Culmus%20Project%20%28GPL%20and%20GPL%2BFE%29/Maxim%20Iorsh%20%28GPL%29/Fancy%20Fonts/anka
+Dorian CLM
+  Culmus Project (GPL and GPL+FE) / Maxim Iorsh (GPL)
+  https://github.com/aharonium/fonts/tree/master/Fonts/Hebrew%20Letters%20with%20Vowels%20%28no%20cantillation%29/Culmus%20Project%20%28GPL%20and%20GPL%2BFE%29/Maxim%20Iorsh%20%28GPL%29/Fancy%20Fonts/dorian
+Journal CLM
+  Culmus Project (GPL and GPL+FE) / Maxim Iorsh (GPL)
+  https://github.com/aharonium/fonts/tree/master/Fonts/Hebrew%20Letters%20only/Culmus%20Project%20%28GPL%20and%20GPL%2BFE%29/Maxim%20Iorsh%20%28GPL%29/Fancy%20Fonts/journal
+E Yehoash Esther
+  Marnie Manning (OFL)
+  https://github.com/aharonium/fonts/tree/master/Fonts/Hebrew%20Letters%20only/Marnie%20Manning%20%28OFL%29
+4Q503
+  Dead Sea Scrolls Project (University of Haifa) / Antony Perrot (SIL OFL)
+  https://github.com/aharonium/fonts/tree/master/Fonts/Hebrew%20Letters%20only/Dead%20Sea%20Scrolls%20Project%20%28University%20of%20Haifa%29/Scripta%20Qumranica%20Electronica/Antony%20Perrot%20%28SIL%20OFL%29
+4Q416
+  Dead Sea Scrolls Project (University of Haifa) / Eshbal Ratson and Einat Tamir (SIL OFL)
+  https://github.com/aharonium/fonts/tree/master/Fonts/Hebrew%20Letters%20only/Dead%20Sea%20Scrolls%20Project%20%28University%20of%20Haifa%29/Scripta%20Qumranica%20Electronica/Eshbal%20Ratson%20and%20Einat%20Tamir%20%28SIL%20OFL%29
+4Q417
+  Dead Sea Scrolls Project (University of Haifa) / Einat Tamir (SIL OFL)
+  https://github.com/aharonium/fonts/tree/master/Fonts/Hebrew%20Letters%20only/Dead%20Sea%20Scrolls%20Project%20%28University%20of%20Haifa%29/Scripta%20Qumranica%20Electronica/Einat%20Tamir%20%28SIL%20OFL%29
+4Q418
+  Dead Sea Scrolls Project (University of Haifa) / Einat Tamir (SIL OFL)
+  https://github.com/aharonium/fonts/tree/master/Fonts/Hebrew%20Letters%20only/Dead%20Sea%20Scrolls%20Project%20%28University%20of%20Haifa%29/Scripta%20Qumranica%20Electronica/Einat%20Tamir%20%28SIL%20OFL%29
+Noot
+  Amos Jerbi (OFL)
+  https://github.com/aharonium/fonts/tree/master/Fonts/Hebrew%20Letters%20only/Amos%20Jerbi%20%28OFL%29/Noot
+Aharoni CLM
+  Culmus Project (GPL and GPL+FE) / Maxim Iorsh (GPL)
+  https://github.com/aharonium/fonts/tree/master/Fonts/Hebrew%20Letters%20only/Culmus%20Project%20%28GPL%20and%20GPL%2BFE%29/Maxim%20Iorsh%20%28GPL%29/Basic%20Fonts/Aharoni
+Gan CLM
+  Culmus Project (GPL and GPL+FE) / Maxim Iorsh (GPL)
+  https://github.com/aharonium/fonts/tree/master/Fonts/Hebrew%20Letters%20only/Culmus%20Project%20%28GPL%20and%20GPL%2BFE%29/Maxim%20Iorsh%20%28GPL%29/Fancy%20Fonts/gan
+Gladia CLM
+  Culmus Project (GPL and GPL+FE) / Maxim Iorsh (GPL)
+  https://github.com/aharonium/fonts/tree/master/Fonts/Hebrew%20Letters%20only/Culmus%20Project%20%28GPL%20and%20GPL%2BFE%29/Maxim%20Iorsh%20%28GPL%29/Fancy%20Fonts/gladia
+Horev CLM
+  Culmus Project (GPL and GPL+FE) / Maxim Iorsh (GPL)
+  https://github.com/aharonium/fonts/tree/master/Fonts/Hebrew%20Letters%20only/Culmus%20Project%20%28GPL%20and%20GPL%2BFE%29/Maxim%20Iorsh%20%28GPL%29/Fancy%20Fonts/horev
+Trashim CLM
+  Culmus Project (GPL and GPL+FE) / Maxim Iorsh (GPL)
+  https://github.com/aharonium/fonts/tree/master/Fonts/Hebrew%20Letters%20only/Culmus%20Project%20%28GPL%20and%20GPL%2BFE%29/Maxim%20Iorsh%20%28GPL%29/Fancy%20Fonts/trashim
+Comix No2 CLM
+  Culmus Project (GPL and GPL+FE) / Richard Schoeller (GPL)
+  https://github.com/aharonium/fonts/tree/master/Fonts/Hebrew%20Letters%20only/Culmus%20Project%20%28GPL%20and%20GPL%2BFE%29/Richard%20Schoeller%20%28GPL%29/comix
+MigdalHaemeq
+  Elad Mordechai Mizrahi (GPL and OFL) / migdal-haemeq (OFL)
+  https://github.com/aharonium/fonts/tree/master/Fonts/Hebrew%20Letters%20only/Elad%20Mordechai%20Mizrahi%20%28GPL%20and%20OFL%29/migdal-haemeq%20%28OFL%29
+Retro Perspective
+  Elad Mordechai Mizrahi (GPL and OFL) / retro-perspective (OFL)
+  https://github.com/aharonium/fonts/tree/master/Fonts/Hebrew%20Letters%20only/Elad%20Mordechai%20Mizrahi%20%28GPL%20and%20OFL%29/retro-perspective%20%28OFL%29
+Stopmotion
+  Elad Mordechai Mizrahi (GPL and OFL) / stop-motion (OFL)
+  https://github.com/aharonium/fonts/tree/master/Fonts/Hebrew%20Letters%20only/Elad%20Mordechai%20Mizrahi%20%28GPL%20and%20OFL%29/stop-motion%20%28OFL%29
+Tnua-Libre
+  Elad Mordechai Mizrahi (GPL and OFL) / tnua-libre (GPL)
+  https://github.com/aharonium/fonts/tree/master/Fonts/Hebrew%20Letters%20only/Elad%20Mordechai%20Mizrahi%20%28GPL%20and%20OFL%29/tnua-libre%20%28GPL%29
+Asakim
+  Printer Killer (OFL)
+  https://github.com/aharonium/fonts/tree/master/Fonts/Hebrew%20Letters%20only/Printer%20Killer%20%28OFL%29/asakim
+Reuben
+  Baruch Sienna (OFL)
+  https://github.com/aharonium/fonts/tree/master/Fonts/Hebrew%20Letters%20with%20Vowels%20%28no%20cantillation%29/Baruch%20Sienna%20%28OFL%29/Reuben
+Nehama
+  Printer Killer (OFL)
+  https://github.com/aharonium/fonts/tree/master/Fonts/Hebrew%20Letters%20only/Printer%20Killer%20%28OFL%29/nehama
+Hatkafa
+  Umar ben Nafi (OFL)
+  https://github.com/aharonium/fonts/tree/master/Fonts/Hebrew%20Letters%20with%20Vowels%20%28no%20cantillation%29/Umar%20ben%20Nafi%20%28OFL%29/Hatkafa/TTF
+Barzel
+  SIL Open Font License 1.1
+  https://fontsource.org/fonts/barzel
+Heblock
+  SIL Open Font License 1.1
+  https://fontsource.org/fonts/heblock
+Shearim
+  SIL Open Font License 1.1
+  https://fontsource.org/fonts/shearim
+Dragon
+  Printer Killer (OFL)
+  https://github.com/aharonium/fonts/tree/master/Fonts/Hebrew%20Letters%20only/Printer%20Killer%20%28OFL%29/dragon
+PtilWide
+  Amos Jerbi (OFL)
+  https://github.com/aharonium/fonts/tree/master/Fonts/Hebrew%20Letters%20only/Amos%20Jerbi%20%28OFL%29/Ptil
+Carmelit
+  Amos Jerbi (OFL)
+  https://github.com/aharonium/fonts/tree/master/Fonts/Hebrew%20Letters%20only/Amos%20Jerbi%20%28OFL%29/Carmelit
+Carmela
+  Nir Yenni (OFL)
+  https://github.com/aharonium/fonts/tree/master/Fonts/Hebrew%20Letters%20only/Nir%20Yenni%20%28OFL%29/Carmela
+Ellinia CLM
+  Culmus Project (GPL and GPL+FE) / Maxim Iorsh (GPL)
+  https://github.com/aharonium/fonts/tree/master/Fonts/Hebrew%20Letters%20only/Culmus%20Project%20%28GPL%20and%20GPL%2BFE%29/Maxim%20Iorsh%20%28GPL%29/Basic%20Fonts/Ellinia
+Yehuda CLM
+  Culmus Project (GPL and GPL+FE) / Maxim Iorsh (GPL)
+  https://github.com/aharonium/fonts/tree/master/Fonts/Hebrew%20Letters%20only/Culmus%20Project%20%28GPL%20and%20GPL%2BFE%29/Maxim%20Iorsh%20%28GPL%29/Basic%20Fonts/Yehuda
+Nachlieli CLM
+  Culmus Project (GPL+FE) / Maxim Iorsh (GPL)
+  https://github.com/aharonium/fonts/tree/master/Fonts/Hebrew%20Letters%20with%20Vowels%20and%20Cantillation/Culmus%20Project%20%28GPL%2BFE%29/Maxim%20Iorsh%20%28GPL%29/Nachlieli
+Pfennig
+  Daniel Johnson (OFL)
+  https://github.com/aharonium/fonts/tree/master/Fonts/Hebrew%20Letters%20only/Daniel%20Johnson%20%28OFL%29/pfennig
+felix007
+  Felix Wasserstein (OFL)
+  https://github.com/aharonium/fonts/tree/master/Fonts/Hebrew%20Letters%20only/Felix%20Wasserstein%20%28OFL%29/felix007
+Stam Ashkenaz CLM
+  Culmus Project (GPL and GPL+FE) / Yoram Gnat (GPL+FE)
+  https://github.com/aharonium/fonts/tree/master/Fonts/Hebrew%20Letters%20only/Culmus%20Project%20%28GPL%20and%20GPL%2BFE%29/Yoram%20Gnat%20%28GPL%2BFE%29/Sofer%20Stam/Sofer%20Stam%20Ashkenaz
+Stam Sefarad CLM
+  Culmus Project (GPL and GPL+FE) / Yoram Gnat (GPL+FE)
+  https://github.com/aharonium/fonts/tree/master/Fonts/Hebrew%20Letters%20only/Culmus%20Project%20%28GPL%20and%20GPL%2BFE%29/Yoram%20Gnat%20%28GPL%2BFE%29/Sofer%20Stam/Sofer%20Stam%20Sefarad
+Lulav CLM
+  Culmus Project (GPL and GPL+FE) / Maxim Iorsh (GPL)
+  https://github.com/aharonium/fonts/tree/master/Fonts/Hebrew%20Letters%20only/Culmus%20Project%20%28GPL%20and%20GPL%2BFE%29/Maxim%20Iorsh%20%28GPL%29/Fancy%20Fonts/lulav
+Ozrad CLM
+  Culmus Project (GPL and GPL+FE) / Maxim Iorsh (GPL)
+  https://github.com/aharonium/fonts/tree/master/Fonts/Hebrew%20Letters%20only/Culmus%20Project%20%28GPL%20and%20GPL%2BFE%29/Maxim%20Iorsh%20%28GPL%29/Fancy%20Fonts/ozrad
+Nesher Gadol
+  Isaac Gantwerk Mayer (OFL)
+  https://github.com/aharonium/fonts/tree/master/Fonts/Hebrew%20Letters%20only/Isaac%20Gantwerk%20Mayer%20%28OFL%29/Nesher%20Gadol
+Romm Vilna
+  Ilan Elovitz (OFL)
+  https://github.com/aharonium/fonts/tree/master/Fonts/Hebrew%20Letters%20only/Ilan%20Elovitz%20%28OFL%29/RommVilna
+Meldo Rashi
+  Nathan Gross (OFL)
+  https://github.com/aharonium/fonts/tree/master/Fonts/Hebrew%20Letters%20with%20Vowels%20%28no%20cantillation%29/Nathan%20Gross%20%28OFL%29/MeldoRashi
+Farissol CLM
+  Culmus Project (GPL and GPL+FE) / Maxim Iorsh (GPL)
+  https://github.com/aharonium/fonts/tree/master/Fonts/Hebrew%20Letters%20only/Culmus%20Project%20%28GPL%20and%20GPL%2BFE%29/Maxim%20Iorsh%20%28GPL%29/Fancy%20Fonts/farissol
+Drugulin CLM
+  Culmus Project (GPL and GPL+FE) / Maxim Iorsh (GPL)
+  https://github.com/aharonium/fonts/tree/master/Fonts/Hebrew%20Letters%20with%20Vowels%20%28no%20cantillation%29/Culmus%20Project%20%28GPL%20and%20GPL%2BFE%29/Maxim%20Iorsh%20%28GPL%29/Basic%20Fonts/Drugulin
+Hadasim CLM
+  Culmus Project (GPL and GPL+FE) / Maxim Iorsh (GPL)
+  https://github.com/aharonium/fonts/tree/master/Fonts/Hebrew%20Letters%20with%20Vowels%20%28no%20cantillation%29/Culmus%20Project%20%28GPL%20and%20GPL%2BFE%29/Maxim%20Iorsh%20%28GPL%29/Basic%20Fonts/Hadasim
+Keter YG
+  Culmus Project (GPL+FE) / Yoram Gnat (GPL+FE)
+  https://github.com/aharonium/fonts/tree/master/Fonts/Hebrew%20Letters%20with%20Vowels%20and%20Cantillation/Culmus%20Project%20%28GPL%2BFE%29/Yoram%20Gnat%20%28GPL%2BFE%29/Taamey-Culmus/KeterYG
+Shofar
+  Culmus Project (GPL+FE) / Yoram Gnat (GPL+FE)
+  https://github.com/aharonium/fonts/tree/master/Fonts/Hebrew%20Letters%20with%20Vowels%20and%20Cantillation/Culmus%20Project%20%28GPL%2BFE%29/Yoram%20Gnat%20%28GPL%2BFE%29/Taamey-Culmus/Shofar
+Ktav Yad CLM Medium
+  Culmus Project, Maxim Iorsh (GPL)
+  https://github.com/aharonium/fonts/tree/master/Fonts/Hebrew%20Letters%20only/Culmus%20Project%20%28GPL%20and%20GPL%2BFE%29/Maxim%20Iorsh%20%28GPL%29/Fancy%20Fonts/ktav-yad

@@ -1,0 +1,617 @@
+[
+ {
+  "name": "אבי גולדברג",
+  "slug": "avi-goldberg",
+  "en": "Avi Goldberg"
+ },
+ {
+  "name": "אביה גנוט",
+  "slug": "aviya-genut",
+  "en": "Aviya Genut"
+ },
+ {
+  "name": "אבשלום יאיר פרץ",
+  "slug": "avshalom-yair-peretz",
+  "en": "Avshalom Yair Peretz"
+ },
+ {
+  "name": "אגם נעים",
+  "slug": "agam-naim",
+  "en": "Agam Naim"
+ },
+ {
+  "name": "אדיר טמם",
+  "slug": "adir-tamam",
+  "en": "Adir Tamam"
+ },
+ {
+  "name": "אדיר מסיקה",
+  "slug": "adir-mesika",
+  "en": "Adir Mesika"
+ },
+ {
+  "name": "אדיר פורטוגל",
+  "slug": "adir-portugal",
+  "en": "Adir Portugal"
+ },
+ {
+  "name": "אהרון ארתור מרקוביצ’י",
+  "slug": "aharon-arthur-markovitzi",
+  "en": "Aharon Arthur Markovitzi"
+ },
+ {
+  "name": "אוהד (בּוּדִי) כהן",
+  "slug": "ohad-budi-cohen",
+  "en": "Ohad Budi Cohen"
+ },
+ {
+  "name": "אור ברנדס",
+  "slug": "or-brandes",
+  "en": "Or Brandes"
+ },
+ {
+  "name": "אורי בר אור",
+  "slug": "uri-bar-or",
+  "en": "Uri Bar Or"
+ },
+ {
+  "name": "אורי ג’רבי",
+  "slug": "ori-gerby",
+  "en": "Ori Gerby"
+ },
+ {
+  "name": "אורי יצחק חדד",
+  "slug": "ori-izhak-hadad",
+  "en": "Ori Izhak Hadad"
+ },
+ {
+  "name": "אוריה יעקב",
+  "slug": "oriya-yaakov",
+  "en": "Oriya Yaakov"
+ },
+ {
+  "name": "אוריה מש",
+  "slug": "uriah-mash",
+  "en": "Uriah Mash"
+ },
+ {
+  "name": "אייל קליין",
+  "slug": "eyal-klein",
+  "en": "Eyal Klein"
+ },
+ {
+  "name": "איל מאיר ברקוביץ",
+  "slug": "eyal-meir-berkowitz",
+  "en": "Eyal Meir Berkowitz"
+ },
+ {
+  "name": "אילון ויס",
+  "slug": "elon-wiess",
+  "en": "Elon Wiess"
+ },
+ {
+  "name": "איליי גבריאל אטדגי",
+  "slug": "ilay-gabriel-atedgi",
+  "en": "Ilay Gabriel Atedgi"
+ },
+ {
+  "name": "איתי יהודה",
+  "slug": "itay-yehuda",
+  "en": "Itay Yehuda"
+ },
+ {
+  "name": "איתי יהושע",
+  "slug": "itay-yehoshua",
+  "en": "Itay Yehoshua"
+ },
+ {
+  "name": "איתי מאור",
+  "slug": "itay-maor",
+  "en": "Itay Maor"
+ },
+ {
+  "name": "איתי סייף",
+  "slug": "itai-seif",
+  "en": "Itai Seif"
+ },
+ {
+  "name": "איתן דב רוזנצוויג",
+  "slug": "eitan-rosenzweig",
+  "en": "Eitan Rosenzweig"
+ },
+ {
+  "name": "איתן פיש",
+  "slug": "eitan-fisch",
+  "en": "Eitan Fisch"
+ },
+ {
+  "name": "אליה הלל",
+  "slug": "eliya-hillel",
+  "en": "Eliya Hillel"
+ },
+ {
+  "name": "אלירן אברג’ל",
+  "slug": "eliran-abargel",
+  "en": "Eliran Abargel"
+ },
+ {
+  "name": "אלקנה נוילנדר",
+  "slug": "elkana-newlander",
+  "en": "Elkana Newlander"
+ },
+ {
+  "name": "אפיק טרי",
+  "slug": "afik-tery",
+  "en": "Afik Tery"
+ },
+ {
+  "name": "אריה ריין",
+  "slug": "aryeh-rein",
+  "en": "Aryeh Rein"
+ },
+ {
+  "name": "בן בנימין כהן",
+  "slug": "ben-binyamin-cohen",
+  "en": "Ben Binyamin Cohen"
+ },
+ {
+  "name": "ברק חיים בן ואליד",
+  "slug": "barak-chaim-ben-valid",
+  "en": "Barak Chaim Ben Valid"
+ },
+ {
+  "name": "גיא עזר",
+  "slug": "guy-azar",
+  "en": "Guy Azar"
+ },
+ {
+  "name": "דביר זכאי",
+  "slug": "dvir-zakay",
+  "en": "Dvir Zakay"
+ },
+ {
+  "name": "דביר רחמים",
+  "slug": "dvir-rahamim",
+  "en": "Dvir Rahamim"
+ },
+ {
+  "name": "דור מנגדי",
+  "slug": "dor-mangadi",
+  "en": "Dor Mangadi"
+ },
+ {
+  "name": "דור שדה",
+  "slug": "dor-sade",
+  "en": "Dor Sade"
+ },
+ {
+  "name": "דורין אטיאס",
+  "slug": "dorin-atias",
+  "en": "Dorin Atias"
+ },
+ {
+  "name": "דניאל לוי לודמיר",
+  "slug": "daniel-levi-ludmir",
+  "en": "Daniel Levi Ludmir"
+ },
+ {
+  "name": "דרור אלטון",
+  "slug": "dror-altun",
+  "en": "Dror Altun"
+ },
+ {
+  "name": "הדס ברנץ",
+  "slug": "hadas-brantz",
+  "en": "Hadas Brantz"
+ },
+ {
+  "name": "הראל איתח",
+  "slug": "harel-ittah",
+  "en": "Harel Ittah"
+ },
+ {
+  "name": "זיו פפה שפירא",
+  "slug": "ziv-pepe-shapira",
+  "en": "Ziv Pepe Shapira"
+ },
+ {
+  "name": "חן בוכריס",
+  "slug": "chen-buchris",
+  "en": "Chen Buchris"
+ },
+ {
+  "name": "חן בן אבי",
+  "slug": "chen-ben-avi",
+  "en": "Chen Ben Avi"
+ },
+ {
+  "name": "חנה’לה קריצמן",
+  "slug": "hana-kritzman",
+  "en": "Hana Kritzman"
+ },
+ {
+  "name": "יאיר כהן",
+  "slug": "yair-cohen",
+  "en": "Yair Cohen"
+ },
+ {
+  "name": "ידידיה רזיאל",
+  "slug": "yedidya-raziel",
+  "en": "Yedidya Raziel"
+ },
+ {
+  "name": "יהודה נתן כהן",
+  "slug": "yehuda-natan-cohen",
+  "en": "Yehuda Natan Cohen"
+ },
+ {
+  "name": "יהונתן צור (׳ברנש׳)",
+  "slug": "yehonatan-tzor",
+  "en": "Yehonatan Tzor"
+ },
+ {
+  "name": "יובל גבאי",
+  "slug": "yuval-gabay",
+  "en": "Yuval Gabay"
+ },
+ {
+  "name": "יוגב פזי",
+  "slug": "yogev-pazy",
+  "en": "Yogev Pazy"
+ },
+ {
+  "name": "יותם בן בסט",
+  "slug": "yotam-ben-basat",
+  "en": "Yotam Ben Basat"
+ },
+ {
+  "name": "יחזקאל חיזגיל רזילוב",
+  "slug": "yehezkel-razilov",
+  "en": "Yehezkel Razilov"
+ },
+ {
+  "name": "יעל לייבושור",
+  "slug": "yael-leibushor",
+  "en": "Yael Leibushor"
+ },
+ {
+  "name": "יעקב עוזרי",
+  "slug": "yaakov-ozeri",
+  "en": "Yaakov Ozeri"
+ },
+ {
+  "name": "יפתח יעבץ",
+  "slug": "iftah-yavetz",
+  "en": "Iftah Yavetz"
+ },
+ {
+  "name": "יצהר הופמן",
+  "slug": "yitzhar-hoffman",
+  "en": "Yitzhar Hoffman"
+ },
+ {
+  "name": "לבנת לוי",
+  "slug": "livnat-levi",
+  "en": "Livnat Levi"
+ },
+ {
+  "name": "ליאור אטיאס",
+  "slug": "lior-atias",
+  "en": "Lior Atias"
+ },
+ {
+  "name": "ליאור סימינוביץ’",
+  "slug": "lior-siminovich",
+  "en": "Lior Siminovich"
+ },
+ {
+  "name": "ליבי כהן-מגורי",
+  "slug": "libby-cohen-meguri",
+  "en": "Libby Cohen Meguri"
+ },
+ {
+  "name": "לידור יוסף קרואני",
+  "slug": "lidor-yosef-karavani",
+  "en": "Lidor Yosef Karavani"
+ },
+ {
+  "name": "לילי ורם איתמרי",
+  "slug": "itamari-lili-ram",
+  "en": "Itamari Lili Ram"
+ },
+ {
+  "name": "לין דפני",
+  "slug": "lin-dafni",
+  "en": "Lin Dafni"
+ },
+ {
+  "name": "מור סויד גבאי",
+  "slug": "mor-swid-gabay",
+  "en": "Mor Swid Gabay"
+ },
+ {
+  "name": "מיכאל בן חמו",
+  "slug": "michael-ben-hamo",
+  "en": "Michael Ben Hamo"
+ },
+ {
+  "name": "מיכאל ליזמי",
+  "slug": "michael-lizmi",
+  "en": "Michael Lizmi"
+ },
+ {
+  "name": "מלכיה גרוס",
+  "slug": "malkia-gross",
+  "en": "Malkia Gross"
+ },
+ {
+  "name": "מעיין (שוזי) פרלשטיין",
+  "slug": "maayan-shoozy-pearlstein",
+  "en": "Maayan Shoozy Pearlstein"
+ },
+ {
+  "name": "מעיין עידן",
+  "slug": "maayan-idan",
+  "en": "Maayan Idan"
+ },
+ {
+  "name": "משה אברהם בר און",
+  "slug": "moshe-bar-on",
+  "en": "Moshe Bar On"
+ },
+ {
+  "name": "מתי וייס",
+  "slug": "mati-weiss",
+  "en": "Mati Weiss"
+ },
+ {
+  "name": "נבו ארד",
+  "slug": "nevo-arad",
+  "en": "Nevo Arad"
+ },
+ {
+  "name": "נוי תפארת זעפרני",
+  "slug": "noy-tiferet-zafrani",
+  "en": "Noy Tiferet Zafrani"
+ },
+ {
+  "name": "נועה זנדר",
+  "slug": "noa-zender",
+  "en": "Noa Zender"
+ },
+ {
+  "name": "נועה פרייס",
+  "slug": "noa-price",
+  "en": "Noa Price"
+ },
+ {
+  "name": "נועם אברמוביץ",
+  "slug": "noam-avramovich",
+  "en": "Noam Avramovich"
+ },
+ {
+  "name": "נטע אפשטין",
+  "slug": "netta-epstein",
+  "en": "Netta Epstein"
+ },
+ {
+  "name": "ניב רביב",
+  "slug": "niv-raviv",
+  "en": "Niv Raviv"
+ },
+ {
+  "name": "נערן אשחר",
+  "slug": "naaran-eshchar",
+  "en": "Naaran Eshchar"
+ },
+ {
+  "name": "נתי דוד אלפסי",
+  "slug": "nati-david-alfasi",
+  "en": "Nati David Alfasi"
+ },
+ {
+  "name": "סביון חן קיפר",
+  "slug": "savyon-chen-kipper",
+  "en": "Savyon Chen Kipper"
+ },
+ {
+  "name": "סיון אלקבץ",
+  "slug": "sivan-elkabets",
+  "en": "Sivan Elkabets"
+ },
+ {
+  "name": "סיון ווייל",
+  "slug": "sivan-weil",
+  "en": "Sivan Weil"
+ },
+ {
+  "name": "סיון שדה",
+  "slug": "sivan-sade",
+  "en": "Sivan Sade"
+ },
+ {
+  "name": "סלמאן חבקה",
+  "slug": "salman-habaka",
+  "en": "Salman Habaka"
+ },
+ {
+  "name": "עדי אודיה ברוך",
+  "slug": "adi-odeya-baruch",
+  "en": "Adi Odeya Baruch"
+ },
+ {
+  "name": "עדי ליאון",
+  "slug": "adi-leon",
+  "en": "Adi Leon"
+ },
+ {
+  "name": "עדן נימרי",
+  "slug": "eden-nimri",
+  "en": "Eden Nimri"
+ },
+ {
+  "name": "עדן פרוביזור",
+  "slug": "eden-provisor",
+  "en": "Eden Provisor"
+ },
+ {
+  "name": "עומר וולף",
+  "slug": "omer-wolf",
+  "en": "Omer Wolf"
+ },
+ {
+  "name": "עומרי ניב פיירשטין",
+  "slug": "omri-niv-fireshtein",
+  "en": "Omri Niv Fireshtein"
+ },
+ {
+  "name": "עומרי שורץ",
+  "slug": "omri-shwartz",
+  "en": "Omri Shwartz"
+ },
+ {
+  "name": "עֹז ישעיה גרובר",
+  "slug": "oz-yeshaia-gruber",
+  "en": "Oz Yeshaia Gruber"
+ },
+ {
+  "name": "עידו ברוך",
+  "slug": "ido-baruch",
+  "en": "Ido Baruch"
+ },
+ {
+  "name": "עילי נחמן",
+  "slug": "ilay-nachman",
+  "en": "Ilay Nachman"
+ },
+ {
+  "name": "עלמנאו עמנואל פלקה",
+  "slug": "alemnew-emanuel-feleke",
+  "en": "Alemnew Emanuel Feleke"
+ },
+ {
+  "name": "עמיחי שמעון רובין",
+  "slug": "amichay-rubin",
+  "en": "Amichay Rubin"
+ },
+ {
+  "name": "עמית גואטה",
+  "slug": "amit-guetta",
+  "en": "Amit Guetta"
+ },
+ {
+  "name": "עמית מן",
+  "slug": "amit-man",
+  "en": "Amit Man"
+ },
+ {
+  "name": "עמית פרידמן",
+  "slug": "amit-friedman",
+  "en": "Amit Friedman"
+ },
+ {
+  "name": "ענבר הימן",
+  "slug": "inbar-haiman",
+  "en": "Inbar Haiman"
+ },
+ {
+  "name": "ענר אליקים שפירא",
+  "slug": "aner-shapiro",
+  "en": "Aner Shapiro"
+ },
+ {
+  "name": "ערן אלוני",
+  "slug": "eran-aloni",
+  "en": "Eran Aloni"
+ },
+ {
+  "name": "רון שמר",
+  "slug": "ron-shemer",
+  "en": "Ron Shemer"
+ },
+ {
+  "name": "רוני אשל",
+  "slug": "roni-eshel",
+  "en": "Roni Eshel"
+ },
+ {
+  "name": "רועי דאוי",
+  "slug": "roi-dawy",
+  "en": "Roi Dawy"
+ },
+ {
+  "name": "רועי צ’אפל",
+  "slug": "roey-chapell",
+  "en": "Roey Chapell"
+ },
+ {
+  "name": "רותם יוסף לוי",
+  "slug": "rotem-levy",
+  "en": "Rotem Levy"
+ },
+ {
+  "name": "רינת הודיה (ריני) זגדון",
+  "slug": "rinat-zagdon",
+  "en": "Rinat Zagdon"
+ },
+ {
+  "name": "רני טחן",
+  "slug": "rani-tahan",
+  "en": "Rani Tahan"
+ },
+ {
+  "name": "שאול מויאל",
+  "slug": "shaul-moyal",
+  "en": "Shaul Moyal"
+ },
+ {
+  "name": "שאולי גרינגליק",
+  "slug": "shauli-greenglick",
+  "en": "Shauli Greenglick"
+ },
+ {
+  "name": "שגיא עידן",
+  "slug": "sagi-idan",
+  "en": "Sagi Idan"
+ },
+ {
+  "name": "שחר פרידמן",
+  "slug": "shachar-fridman",
+  "en": "Shachar Fridman"
+ },
+ {
+  "name": "שי שמריז",
+  "slug": "shay-shamriz",
+  "en": "Shay Shamriz"
+ },
+ {
+  "name": "שילה ראוכברגר",
+  "slug": "shilo-rauchberger",
+  "en": "Shilo Rauchberger"
+ },
+ {
+  "name": "שיר חנה ג’ורג’י",
+  "slug": "shir-hana-georgy",
+  "en": "Shir Hana Georgy"
+ },
+ {
+  "name": "שני גבאי",
+  "slug": "shani-gabay",
+  "en": "Shani Gabay"
+ },
+ {
+  "name": "תומר גולן",
+  "slug": "tomer-golan",
+  "en": "Tomer Golan"
+ },
+ {
+  "name": "תמיר אדר",
+  "slug": "tamir-adar",
+  "en": "Tamir Adar"
+ },
+ {
+  "name": "תפארת לפידות",
+  "slug": "tiferet-lapidot",
+  "en": "Tiferet Lapidot"
+ }
+]

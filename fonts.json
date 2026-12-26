@@ -1,0 +1,759 @@
+{
+ "groups": [
+  {
+   "id": "clean",
+   "thin": "נקיים",
+   "bold": "ומודרניים",
+   "desc": "לטקסט רץ, לאתרים ולמצגות."
+  },
+  {
+   "id": "bold",
+   "thin": "עבים",
+   "bold": "ולכותרות",
+   "desc": "לכותרות גדולות, למודעות ולסרטונים."
+  },
+  {
+   "id": "fx",
+   "thin": "מיוחדים",
+   "bold": "עם אפקט",
+   "desc": "למילה אחת גדולה בסרטון, בפוסט או במודעה."
+  },
+  {
+   "id": "classic",
+   "thin": "קלאסיים",
+   "bold": "ואלגנטיים",
+   "desc": "להזמנות, לספרים ולתוכן עם אופי של דפוס."
+  },
+  {
+   "id": "hand",
+   "thin": "כתב",
+   "bold": "יד",
+   "desc": "לסרטונים אישיים, לברכות ולילדים."
+  }
+ ],
+ "fonts": [
+  {
+   "name": "Rubik",
+   "group": "clean",
+   "alt": "רוביק המותג צאנארט חנארט",
+   "nick": "פונט CHANART"
+  },
+  {
+   "name": "Assistant",
+   "group": "clean",
+   "alt": "אסיסטנט"
+  },
+  {
+   "name": "Google Sans",
+   "group": "clean",
+   "weight": 700,
+   "alt": "גוגל סאנס"
+  },
+  {
+   "name": "Open Sans",
+   "group": "clean",
+   "weight": 800,
+   "alt": "אופן סאנס"
+  },
+  {
+   "name": "M PLUS Rounded 1c",
+   "group": "clean",
+   "weight": 800,
+   "alt": "אם פלוס ראונדד מעוגל"
+  },
+  {
+   "name": "Alef",
+   "group": "clean",
+   "weight": 700,
+   "alt": "אלף"
+  },
+  {
+   "name": "Secular One",
+   "group": "bold",
+   "alt": "סקולר"
+  },
+  {
+   "name": "Suez One",
+   "group": "bold",
+   "alt": "סואץ"
+  },
+  {
+   "name": "Karantina",
+   "group": "bold",
+   "scale": 1.35,
+   "alt": "קרנטינה"
+  },
+  {
+   "name": "Fredoka",
+   "group": "bold",
+   "alt": "פרדוקה"
+  },
+  {
+   "name": "Rubik Dirt",
+   "group": "bold",
+   "alt": "רוביק דירט מלוכלך"
+  },
+  {
+   "name": "M PLUS 1p",
+   "group": "bold",
+   "weight": 900,
+   "alt": "אם פלוס"
+  },
+  {
+   "name": "Rubik Bubbles",
+   "group": "fx",
+   "alt": "רוביק באבלס בועות"
+  },
+  {
+   "name": "Rubik Wet Paint",
+   "group": "fx",
+   "alt": "רוביק צבע נוזל"
+  },
+  {
+   "name": "Rubik Spray Paint",
+   "group": "fx",
+   "alt": "רוביק ספריי"
+  },
+  {
+   "name": "Rubik Doodle Shadow",
+   "group": "fx",
+   "alt": "רוביק דודל צל"
+  },
+  {
+   "name": "Rubik Distressed",
+   "group": "fx",
+   "alt": "רוביק שחוק"
+  },
+  {
+   "name": "Rubik Glitch",
+   "group": "fx",
+   "alt": "רוביק גליץ תקלה"
+  },
+  {
+   "name": "Rubik Vinyl",
+   "group": "fx",
+   "alt": "רוביק ויניל"
+  },
+  {
+   "name": "Handjet",
+   "group": "fx",
+   "weight": 700,
+   "scale": 1.2,
+   "alt": "הנדג'ט פיקסלים"
+  },
+  {
+   "name": "Playpen Sans Hebrew",
+   "group": "hand",
+   "weight": 700,
+   "alt": "פלייפן סאנס"
+  },
+  {
+   "name": "Amatic SC",
+   "group": "hand",
+   "weight": 700,
+   "scale": 1.35,
+   "alt": "אמטיק"
+  },
+  {
+   "name": "Gveret Levin",
+   "group": "hand",
+   "scale": 1.1,
+   "alt": "גברת לוין"
+  },
+  {
+   "name": "Ktav Yad CLM",
+   "group": "hand",
+   "weight": 700,
+   "scale": 1.1,
+   "file": "fonts/ktav-yad-clm.otf",
+   "heOnly": true,
+   "alt": "כתב יד"
+  },
+  {
+   "name": "Ktav Yad CLM Medium",
+   "group": "hand",
+   "alt": "כתב יד דק",
+   "file": "fonts/ktav-yad-clm-medium.ttf",
+   "scale": 1.1,
+   "heOnly": true
+  },
+  {
+   "name": "Solitreo",
+   "group": "hand",
+   "scale": 1.1,
+   "alt": "סוליטראו סוליטריאו"
+  },
+  {
+   "name": "FB HACHALUZIM",
+   "group": "bold",
+   "nick": "פונט חב\"ד",
+   "alt": "החלוצים פונטביט hachalutzim",
+   "pending": true
+  },
+  {
+   "name": "Futurism Black",
+   "group": "bold",
+   "nick": "פונט עדן ביבס",
+   "alt": "פיוצ'ריזם פוטוריזם בלאק הפונטייה hafontia",
+   "pending": true
+  },
+  {
+   "name": "Arimo",
+   "group": "clean",
+   "alt": "ארימו"
+  },
+  {
+   "name": "Bona Nova",
+   "group": "classic",
+   "alt": "בונה נובה"
+  },
+  {
+   "name": "Bona Nova SC",
+   "group": "classic",
+   "alt": "בונה נובה"
+  },
+  {
+   "name": "Cardo",
+   "group": "classic",
+   "alt": "קארדו"
+  },
+  {
+   "name": "Cascadia Code",
+   "group": "clean",
+   "alt": "קסקדיה קוד מכונת כתיבה"
+  },
+  {
+   "name": "Cascadia Mono",
+   "group": "clean",
+   "alt": "קסקדיה מונו מכונת כתיבה"
+  },
+  {
+   "name": "Cousine",
+   "group": "clean",
+   "alt": "קוזין מכונת כתיבה"
+  },
+  {
+   "name": "Libertinus Serif",
+   "group": "classic",
+   "alt": "ליברטינוס"
+  },
+  {
+   "name": "Lunasima",
+   "group": "clean",
+   "alt": "לונאסימה"
+  },
+  {
+   "name": "Noto Rashi Hebrew",
+   "group": "classic",
+   "alt": "כתב רש\"י נוטו"
+  },
+  {
+   "name": "Rubik 80s Fade",
+   "group": "fx",
+   "alt": "רוביק שנות השמונים"
+  },
+  {
+   "name": "Rubik Beastly",
+   "group": "fx",
+   "alt": "רוביק מפלצת"
+  },
+  {
+   "name": "Rubik Broken Fax",
+   "group": "fx",
+   "alt": "רוביק פקס שבור"
+  },
+  {
+   "name": "Rubik Burned",
+   "group": "fx",
+   "alt": "רוביק שרוף"
+  },
+  {
+   "name": "Rubik Doodle Triangles",
+   "group": "fx",
+   "alt": "רוביק דודל משולשים"
+  },
+  {
+   "name": "Rubik Gemstones",
+   "group": "fx",
+   "alt": "רוביק אבני חן יהלומים"
+  },
+  {
+   "name": "Rubik Glitch Pop",
+   "group": "fx",
+   "alt": "רוביק גליץ פופ"
+  },
+  {
+   "name": "Rubik Iso",
+   "group": "fx",
+   "alt": "רוביק איזו תלת מימד"
+  },
+  {
+   "name": "Rubik Lines",
+   "group": "fx",
+   "alt": "רוביק קווים פסים"
+  },
+  {
+   "name": "Rubik Maps",
+   "group": "fx",
+   "alt": "רוביק מפות"
+  },
+  {
+   "name": "Rubik Marker Hatch",
+   "group": "fx",
+   "alt": "רוביק מרקר טוש"
+  },
+  {
+   "name": "Rubik Maze",
+   "group": "fx",
+   "alt": "רוביק מבוך"
+  },
+  {
+   "name": "Rubik Microbe",
+   "group": "fx",
+   "alt": "רוביק חיידק"
+  },
+  {
+   "name": "Rubik Moonrocks",
+   "group": "fx",
+   "alt": "רוביק אבני ירח"
+  },
+  {
+   "name": "Rubik Pixels",
+   "group": "fx",
+   "alt": "רוביק פיקסלים"
+  },
+  {
+   "name": "Rubik Puddles",
+   "group": "fx",
+   "alt": "רוביק שלוליות"
+  },
+  {
+   "name": "Rubik Scribble",
+   "group": "fx",
+   "alt": "רוביק קשקוש שרבוט"
+  },
+  {
+   "name": "Rubik Storm",
+   "group": "fx",
+   "alt": "רוביק סערה"
+  },
+  {
+   "name": "Tinos",
+   "group": "classic",
+   "alt": "טינוס"
+  },
+  {
+   "name": "Refoyl",
+   "group": "hand",
+   "alt": "רפאל כתב יד",
+   "file": "fonts/refoyl.ttf",
+   "heOnly": true,
+   "scale": 0.8
+  },
+  {
+   "name": "Nachlaot",
+   "group": "hand",
+   "alt": "נחלאות כתב יד",
+   "file": "fonts/nachlaot.ttf",
+   "scale": 1.3,
+   "heOnly": true
+  },
+  {
+   "name": "Miri",
+   "group": "hand",
+   "alt": "מירי כתב יד",
+   "file": "fonts/miri.ttf",
+   "heOnly": true
+  },
+  {
+   "name": "Nesher Katon",
+   "group": "hand",
+   "alt": "נשר קטן כתב יד",
+   "file": "fonts/nesher-katon.ttf",
+   "scale": 1,
+   "heOnly": true
+  },
+  {
+   "name": "Mashkit",
+   "group": "hand",
+   "alt": "משקיט כתב חצי קולמוס יד",
+   "file": "fonts/mashkit.ttf",
+   "scale": 1.1,
+   "heOnly": true
+  },
+  {
+   "name": "Meldo Solitreo",
+   "group": "hand",
+   "alt": "מלדו סוליטריאו כתב יד ספרדי",
+   "file": "fonts/meldo-solitreo.otf",
+   "scale": 1.1
+  },
+  {
+   "name": "Shmulik CLM",
+   "group": "hand",
+   "alt": "שמוליק כתב יד",
+   "file": "fonts/shmulik-clm.ttf",
+   "scale": 1.1,
+   "heOnly": true
+  },
+  {
+   "name": "Makabi YG",
+   "group": "hand",
+   "alt": "מכבי מגילה כתב יד",
+   "file": "fonts/makabi-yg.ttf",
+   "scale": 1.1
+  },
+  {
+   "name": "Anka CLM",
+   "group": "hand",
+   "alt": "אנקה כתב יד",
+   "file": "fonts/anka-clm.ttf",
+   "heOnly": true
+  },
+  {
+   "name": "Dorian CLM",
+   "group": "hand",
+   "alt": "דוריאן כתב יד",
+   "file": "fonts/dorian-clm.ttf",
+   "heOnly": true
+  },
+  {
+   "name": "Journal CLM",
+   "group": "hand",
+   "alt": "ז'ורנל יומן כתב יד דק",
+   "file": "fonts/journal-clm.ttf",
+   "scale": 1.15,
+   "heOnly": true
+  },
+  {
+   "name": "E Yehoash Esther",
+   "group": "hand",
+   "alt": "יהואש אסתר כתב יד עתיק",
+   "file": "fonts/e-yehoash-esther.ttf",
+   "scale": 1.05,
+   "heOnly": true
+  },
+  {
+   "name": "4Q503",
+   "group": "hand",
+   "alt": "מגילות קומראן ים המלח כתב יד עתיק",
+   "file": "fonts/4q503.ttf",
+   "scale": 1.4,
+   "heOnly": true
+  },
+  {
+   "name": "4Q416",
+   "group": "hand",
+   "alt": "מגילות קומראן ים המלח כתב יד עתיק",
+   "file": "fonts/4q416.ttf",
+   "scale": 1.3,
+   "heOnly": true
+  },
+  {
+   "name": "4Q417",
+   "group": "hand",
+   "alt": "מגילות קומראן ים המלח כתב יד עתיק",
+   "file": "fonts/4q417.ttf",
+   "scale": 1.15,
+   "heOnly": true
+  },
+  {
+   "name": "4Q418",
+   "group": "hand",
+   "alt": "מגילות קומראן ים המלח כתב יד עתיק",
+   "file": "fonts/4q418.ttf",
+   "scale": 1.15,
+   "heOnly": true
+  },
+  {
+   "name": "Noot",
+   "group": "bold",
+   "alt": "נוט",
+   "file": "fonts/noot.otf",
+   "scale": 0.85
+  },
+  {
+   "name": "Aharoni CLM",
+   "group": "bold",
+   "alt": "אהרוני",
+   "file": "fonts/aharoni-clm.otf",
+   "scale": 1.1
+  },
+  {
+   "name": "Gan CLM",
+   "group": "bold",
+   "alt": "גן",
+   "file": "fonts/gan-clm.ttf",
+   "scale": 1.05,
+   "heOnly": true
+  },
+  {
+   "name": "Gladia CLM",
+   "group": "bold",
+   "alt": "גלדיה",
+   "file": "fonts/gladia-clm.ttf",
+   "scale": 1.05,
+   "heOnly": true
+  },
+  {
+   "name": "Horev CLM",
+   "group": "bold",
+   "alt": "חורב",
+   "file": "fonts/horev-clm.ttf",
+   "scale": 1.2,
+   "heOnly": true
+  },
+  {
+   "name": "Trashim CLM",
+   "group": "bold",
+   "alt": "טרשים",
+   "file": "fonts/trashim-clm.otf",
+   "scale": 1.1,
+   "heOnly": true
+  },
+  {
+   "name": "Comix No2 CLM",
+   "group": "bold",
+   "alt": "קומיקס",
+   "file": "fonts/comix-no2-clm.ttf",
+   "scale": 1.1,
+   "heOnly": true
+  },
+  {
+   "name": "MigdalHaemeq",
+   "group": "bold",
+   "alt": "מגדל העמק",
+   "file": "fonts/migdalhaemeq.ttf",
+   "heOnly": true
+  },
+  {
+   "name": "Retro Perspective",
+   "group": "bold",
+   "alt": "רטרו פרספקטיבה",
+   "file": "fonts/retro-perspective.ttf",
+   "scale": 1.1,
+   "heOnly": true
+  },
+  {
+   "name": "Stopmotion",
+   "group": "bold",
+   "alt": "סטופ מושן",
+   "file": "fonts/stopmotion.ttf"
+  },
+  {
+   "name": "Tnua-Libre",
+   "group": "bold",
+   "alt": "תנועה",
+   "file": "fonts/tnua-libre.ttf",
+   "heOnly": true
+  },
+  {
+   "name": "Asakim",
+   "group": "bold",
+   "alt": "עסקים",
+   "file": "fonts/asakim.ttf",
+   "scale": 1.2,
+   "heOnly": true
+  },
+  {
+   "name": "Reuben",
+   "group": "bold",
+   "alt": "ראובן",
+   "file": "fonts/reuben.ttf",
+   "scale": 1.15,
+   "heOnly": true
+  },
+  {
+   "name": "Nehama",
+   "group": "bold",
+   "alt": "נחמה",
+   "file": "fonts/nehama.ttf",
+   "scale": 1.3,
+   "heOnly": true
+  },
+  {
+   "name": "Hatkafa",
+   "group": "bold",
+   "alt": "התקפה",
+   "file": "fonts/hatkafa.ttf",
+   "heOnly": true
+  },
+  {
+   "name": "Barzel",
+   "group": "bold",
+   "alt": "ברזל",
+   "file": "fonts/barzel.woff2",
+   "heOnly": true
+  },
+  {
+   "name": "Heblock",
+   "group": "bold",
+   "alt": "היבלוק",
+   "file": "fonts/heblock.woff2",
+   "heOnly": true
+  },
+  {
+   "name": "Shearim",
+   "group": "bold",
+   "alt": "שערים",
+   "file": "fonts/shearim.woff2",
+   "heOnly": true
+  },
+  {
+   "name": "Dragon",
+   "group": "fx",
+   "alt": "דרקון",
+   "file": "fonts/dragon.ttf",
+   "scale": 1.3,
+   "heOnly": true
+  },
+  {
+   "name": "PtilWide",
+   "group": "fx",
+   "alt": "פתיל",
+   "file": "fonts/ptilwide.ttf",
+   "heOnly": true
+  },
+  {
+   "name": "Carmelit",
+   "group": "clean",
+   "alt": "כרמלית",
+   "file": "fonts/carmelit.ttf",
+   "scale": 1.05,
+   "heOnly": true
+  },
+  {
+   "name": "Carmela",
+   "group": "clean",
+   "alt": "כרמלה",
+   "file": "fonts/carmela.ttf",
+   "scale": 1.05,
+   "heOnly": true
+  },
+  {
+   "name": "Ellinia CLM",
+   "group": "clean",
+   "alt": "אליניה",
+   "file": "fonts/ellinia-clm.otf",
+   "scale": 1.05,
+   "heOnly": true
+  },
+  {
+   "name": "Yehuda CLM",
+   "group": "clean",
+   "alt": "יהודה",
+   "file": "fonts/yehuda-clm.otf",
+   "scale": 1.05,
+   "heOnly": true
+  },
+  {
+   "name": "Nachlieli CLM",
+   "group": "clean",
+   "alt": "נחליאלי",
+   "file": "fonts/nachlieli-clm.otf",
+   "scale": 1.05
+  },
+  {
+   "name": "Pfennig",
+   "group": "clean",
+   "alt": "פפניג",
+   "file": "fonts/pfennig.ttf",
+   "scale": 1.05
+  },
+  {
+   "name": "felix007",
+   "group": "clean",
+   "alt": "פליקס",
+   "file": "fonts/felix007.ttf",
+   "scale": 1.1
+  },
+  {
+   "name": "Stam Ashkenaz CLM",
+   "group": "classic",
+   "alt": "סת\"ם אשכנז ספר תורה",
+   "file": "fonts/stam-ashkenaz-clm.ttf",
+   "scale": 1.05,
+   "heOnly": true
+  },
+  {
+   "name": "Stam Sefarad CLM",
+   "group": "classic",
+   "alt": "סת\"ם ספרד ספר תורה",
+   "file": "fonts/stam-sefarad-clm.ttf",
+   "scale": 1.05,
+   "heOnly": true
+  },
+  {
+   "name": "Lulav CLM",
+   "group": "classic",
+   "alt": "לולב",
+   "file": "fonts/lulav-clm.otf",
+   "heOnly": true
+  },
+  {
+   "name": "Ozrad CLM",
+   "group": "classic",
+   "alt": "עוזרד",
+   "file": "fonts/ozrad-clm.ttf",
+   "heOnly": true
+  },
+  {
+   "name": "Nesher Gadol",
+   "group": "classic",
+   "alt": "נשר גדול",
+   "file": "fonts/nesher-gadol.ttf",
+   "scale": 1.1,
+   "heOnly": true
+  },
+  {
+   "name": "Romm Vilna",
+   "group": "classic",
+   "alt": "וילנא ראם גמרא",
+   "file": "fonts/romm-vilna.ttf",
+   "scale": 1.1,
+   "heOnly": true
+  },
+  {
+   "name": "Meldo Rashi",
+   "group": "classic",
+   "alt": "כתב רש\"י מלדו",
+   "file": "fonts/meldo-rashi.otf",
+   "scale": 1.05
+  },
+  {
+   "name": "Farissol CLM",
+   "group": "classic",
+   "alt": "פריצול",
+   "file": "fonts/farissol-clm.otf",
+   "scale": 1.1
+  },
+  {
+   "name": "Drugulin CLM",
+   "group": "classic",
+   "alt": "דרוגולין",
+   "file": "fonts/drugulin-clm.otf",
+   "scale": 1.1
+  },
+  {
+   "name": "Hadasim CLM",
+   "group": "classic",
+   "alt": "הדסים",
+   "file": "fonts/hadasim-clm.otf",
+   "scale": 1.05
+  },
+  {
+   "name": "Keter YG",
+   "group": "classic",
+   "alt": "כתר ארם צובא",
+   "file": "fonts/keter-yg.ttf",
+   "scale": 1.05
+  },
+  {
+   "name": "Shofar",
+   "group": "classic",
+   "alt": "שופר",
+   "file": "fonts/shofar.ttf",
+   "scale": 1.05
+  }
+ ]
+}
