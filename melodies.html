@@ -89,28 +89,7 @@ html.has-bar #a11y-panel{bottom:calc(max(12px,env(safe-area-inset-bottom,0px)) +
 @media (min-width:761px){body:has(#nl-badge-frame) #bar{padding-right:216px}}
 @media (max-width:760px){body:has(#nl-badge-frame) #bar{padding-bottom:62px}html.has-bar body:has(#nl-badge-frame){padding-bottom:180px}
 html.has-bar body:has(#nl-badge-frame) #a11y-trigger{bottom:166px!important}html.has-bar body:has(#nl-badge-frame) #a11y-panel{bottom:234px!important;max-height:calc(100vh - 260px)}}
-/* the agent: a small chat in the hero */
-.ag{width:min(760px,100%);margin-top:18px;text-align:right;border-radius:28px;border:1px solid rgba(143,230,240,.3);background:rgba(2,15,18,.55);padding:22px}
-.ag h2{font-size:26px;line-height:1.3}.ag h2 b{font-weight:700;color:var(--cyan-lt)}
-.ag .top2{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:44px}
-.ag .new,.ag .ex button{border:0;border-radius:999px;background:none;box-shadow:inset 0 0 0 1px rgba(143,230,240,.35);color:var(--ink);font-size:16px;line-height:1.35;min-height:44px;padding:8px 18px;cursor:pointer;transition:background .3s,color .3s}
-.ag .new:hover,.ag .ex button:hover{background:var(--grad);color:#062B33}
-.hero .ag p{font-size:17px;max-width:none;color:var(--ink);overflow-wrap:anywhere}
-.log{display:flex;flex-direction:column;gap:14px;margin:12px 0 16px}
-.log .me2{align-self:flex-start;max-width:85%;background:var(--grad);color:#062B33;border-radius:20px 4px 20px 20px;padding:10px 18px}
-.hero .log .me2 p{color:#062B33}
-.log .tunes{grid-template-columns:1fr;gap:10px;max-width:none;margin:12px 0 0}
-.log .tune{background:rgba(255,255,255,.06)}
-.log .soft{color:var(--ink-2);font-size:16px}
-.ex{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:16px}
-.ask{display:flex;gap:10px}
-.ask input{flex:1;min-width:0;min-height:56px;border:1.5px solid var(--cyan);border-radius:999px;background:rgba(2,15,18,.6);color:#fff;font:500 18px/1.3 var(--f-body);padding:10px 24px}
-.ask input::placeholder{color:#A9CBD2;opacity:1}
-.ask button{border:0;border-radius:999px;background:var(--grad);color:#062B33;font-weight:600;font-size:17px;min-height:56px;padding:8px 26px;cursor:pointer;white-space:nowrap}
-.ask button[aria-disabled=true]{opacity:.55;cursor:default}
-.hero .ag .tiny{font-size:15px;color:var(--ink-2);margin-top:12px}
-.ag[hidden],.ex[hidden],.new[hidden]{display:none!important}
-@media (max-width:480px){.ag{padding:18px 14px;border-radius:22px}.ask{flex-direction:column}}
+.talk{border:0;border-radius:999px;background:var(--grad);color:#062B33;font-weight:600;font-size:18px;min-height:56px;padding:10px 32px;cursor:pointer;margin-top:10px}
 .lic{text-align:center;padding:40px 0 48px;color:var(--ink-2)}.lic p{margin:0 auto;max-width:42em}
 @media (max-width:1060px){.tunes{grid-template-columns:1fr;max-width:680px;margin-inline:auto}}
 @media (max-width:760px){.hero .wrap{padding-block:52px 48px}.slide{padding-block:56px}
@@ -187,14 +166,8 @@ html.a11y-reduce-motion #intro{display:none!important}
 <section class="hero"><div class="motif" aria-hidden="true"></div><div class="wrap">
   <span class="kicker">CHANART</span>
   <h1>מרחב <b>המנגינות</b></h1>
-  <p>מנגינות לסרטונים, בלי מילים. אפשר לתאר מה מחפשים או לבחור מהרשימה, ו"העתקה" מעתיקה את השם עם הנחיה מוכנה לצ׳אט.</p>
-  <section class="ag" id="agent" aria-labelledby="agh" hidden>
-    <div class="top2"><h2 id="agh">מצאו לי <b>מנגינה</b></h2><button class="new" id="agnew" type="button" hidden>שיחה חדשה</button></div>
-    <div class="log" id="aglog" role="log" aria-live="polite"><div><p>ספרו לי לְמה צריך מנגינה: מה קורה בסרטון ואיזו הרגשה צריכה להיות. אבחר לכם שלוש מהרשימה.</p></div></div>
-    <div class="ex" id="agex"><button type="button">סרטון יום הולדת מרגש לסבתא</button><button type="button">פתיחה מותחת לחדר בריחה</button><button type="button">רקע שקט לקריינות</button></div>
-    <form class="ask" id="agf"><input id="agq" type="text" maxlength="300" autocomplete="off" aria-label="מה מחפשים" placeholder="למשל: טיול משפחתי בים"><button id="agb" type="submit">שליחה</button></form>
-    <p class="tiny">החיפוש הוא לפי המילים שכתבתם ולפי תיאור המנגינות.</p>
-  </section>
+  <p>מנגינות לסרטונים, בלי מילים. מקשיבים כאן, ו"העתקה" מעתיקה את השם עם הנחיה מוכנה לצ׳אט.</p>
+  <button class="talk" type="button" data-open-agent>להתייעץ עם סוכן המנגינות</button>
   <form class="find" id="find" role="search" hidden>
     <label for="q">חיפוש מנגינה</label>
     <input id="q" type="search" autocomplete="off" spellcheck="false" aria-describedby="qn" placeholder="סגנון, כלי נגינה או שם">
@@ -317,12 +290,14 @@ html.a11y-reduce-motion #intro{display:none!important}
   const au = new Audio(), bar = $('#bar'), sk = $('#sk'); au.preload = 'none'; let cur = null, drag = false;
   const paint = () => {
     const on = !!cur && !au.paused;
-    document.querySelectorAll('.tune').forEach(li => { const me = !!cur && li._t === cur._t; li.classList.toggle('on', me); li.classList.toggle('playing', me && on); li.querySelector('.pb').setAttribute('aria-label', (me && on ? 'עצירת ' : 'ניגון ') + li._t.name + ', ' + li._t.nick); });
+    document.querySelectorAll('.tune').forEach(li => { const me = li === cur; li.classList.toggle('on', me); li.classList.toggle('playing', me && on); li.querySelector('.pb').setAttribute('aria-label', (me && on ? 'עצירת ' : 'ניגון ') + li._t.name + ', ' + li._t.nick); });
     bar.classList.toggle('playing', on); $('#bp').setAttribute('aria-label', on ? 'עצירה' : 'ניגון');
   };
-  const start = () => au.play().catch(e => { if (e.name === 'AbortError') return; $('#bs').textContent = ''; $('#bn').textContent = 'המנגינה לא נטענה. אפשר לנסות שוב.'; paint(); });
+  window.addEventListener('chanart-play', e => { if (e.detail !== 'page') au.pause(); });
+  const start = () => { window.dispatchEvent(new CustomEvent('chanart-play', {detail: 'page'})); return play(); };
+  const play = () => au.play().catch(e => { if (e.name === 'AbortError') return; $('#bs').textContent = ''; $('#bn').textContent = 'המנגינה לא נטענה. אפשר לנסות שוב.'; paint(); });
   function toggle(li) {
-    if (!cur || cur._t !== li._t) {
+    if (cur !== li) {
       cur = li; const t = li._t; au.src = 'tunes/' + t.slug + '.m4a'; $('#bn').textContent = t.nick; $('#bs').textContent = t.name;
       sk.max = Math.floor(t.sec); sk.value = 0; $('#t1').textContent = '0:00'; $('#t2').textContent = mmss(t.sec); bar.hidden = false; document.documentElement.classList.add('has-bar'); start();
     } else if (au.paused) { $('#bn').textContent = li._t.nick; $('#bs').textContent = li._t.name; if (au.error) au.load(); start(); } else au.pause();
@@ -339,42 +314,6 @@ html.a11y-reduce-motion #intro{display:none!important}
     n.dir = 'ltr'; n.lang = 'en'; nm.append(n, ' · ' + mmss(t.sec)); tx.append(el('h3', '', t.nick), nm, el('span', 'me', t.use));
     c.setAttribute('aria-label', 'העתקת ' + t.name + ' עם הנחיה לצ׳אט'); c.onclick = () => copy(t, g, c);
     d.href = 'tunes/' + t.slug + '.m4a'; d.download = t.name + '.m4a'; d.setAttribute('aria-label', 'הורדת ' + t.name); act.append(c, d); li.append(pb, tx, act); return li;
-  }
-  /* the agent: asks our own server function (an AI that knows the list). If it can't answer, a keyword search in the page steps in. */
-  const HINTS = [[/מתח|מותח|דרמ|טריילר|מרדף|פעולה|בריחה|משימה/, 'drama', 3], [/בלש|תעלומ|חיד|מסתור|סוד|מוזר|קסם|קסומ|בריחה/, 'mystery', 2], [/מרגש|אהב|סבת|סבא|געגוע|תודה|זיכר|פריד|אמא|אבא|נוגע/, 'heart', 3], [/רגוע|שקט|קריינות|לימוד|טבע|נוף|נינוח|תפיל|הרפי/, 'calm', 3],
-    [/ילד|גן |מועדון|משחק|מצחיק|הומור|בדיח|שטות|חידון/, 'kids', 3], [/שמח|יום הולדת|חגיג|מסיב|טיול|קיץ|משפח|ים(?= |$)|כיף|קליל/, 'happy', 2], [/חתונ|כליזמר|חסיד|יהוד|תנ״?ך|תנך|עתיק|מדבר|ריקוד|חנוכ|פורים|התוועד/, 'folk', 3],
-    [/גיבור|ניצחון|נצחון|אפי|הכרז|חגיגי|ענק|סיום/, 'epic', 2], [/עסק|שיווק|מוצר|טכנולוג|קורס|בינה|השק|פרסומ|אפליקצ| ai/, 'tech', 3], [/אוכל|מסעד|אירוח|ערב|ג׳אז|גאז|אלגנט|מלון/, 'jazz', 3]];
-  const AI = false;
-  function agent(d, norm) {
-    const box = $('#agent'), log = $('#aglog'), q = $('#agq'), btn = $('#agb'), ex = $('#agex'), first = log.firstElementChild, name = {}, about = {}; let chat = [], busy = false, turn = 0;
-    d.groups.forEach(g => { name[g.id] = g.thin + ' ' + g.bold; about[g.id] = g.desc; });
-    const smooth = () => matchMedia('(prefers-reduced-motion:reduce)').matches || document.documentElement.classList.contains('a11y-reduce-motion') ? 'auto' : 'smooth';
-    const say = (text, mine) => { const b = el('div', mine ? 'me2' : ''); b.append(el('p', '', text)); log.append(b); return b; };
-    const local = text => {
-      const s = ' ' + text.toLowerCase() + ' ', words = norm(text).split(' ').filter(w => w.length > 2), used = new Set(chat.flatMap(m => m.slugs || []));
-      return d.tunes.map((t, i) => { let n = 0; HINTS.forEach(h => { if (h[1] === t.group && h[0].test(s)) n += h[2]; });
-        const hay = norm([t.name, t.nick, t.use, t.inst].join(' ')); words.forEach(w => { if (hay.includes(w) || (w.length > 3 && /^[ולבהמש]/.test(w) && hay.includes(w.slice(1)))) n += 2; });
-        return {t, n: used.has(t.slug) ? 0 : n, i}; }).filter(x => x.n).sort((a, b) => b.n - a.n || a.i - b.i).slice(0, 3).map(x => ({slug: x.t.slug, why: 'מתאימה ל: ' + x.t.use}));
-    };
-    async function send(text) {
-      text = text.trim(); if (!text || busy) return; busy = true; const mine = ++turn; btn.setAttribute('aria-disabled', 'true'); ex.hidden = true; $('#agnew').hidden = false; q.value = '';
-      const asked = say(text, true), wait = say('מחפש מנגינה מתאימה…'); wait.firstChild.className = 'soft'; chat.push({role: 'user', text}); let a = null;
-      try {
-        const r = !AI ? {} : await fetch('/api/melody-agent', {method: 'POST', headers: {'content-type': 'application/json'}, signal: AbortSignal.timeout(45000),
-          body: JSON.stringify({messages: chat.slice(-9).map(m => ({role: m.role, text: m.text + (m.slugs && m.slugs.length ? ' [הוצעו: ' + m.slugs.join(', ') + ']' : '')}))})});
-        if (r.ok) { a = await r.json(); if (typeof a.reply !== 'string' || !Array.isArray(a.picks)) a = null; }
-      } catch (e) {}
-      if (mine !== turn) return; /* a new chat was started meanwhile */
-      if (!a) { const picks = local(text); a = {picks, reply: picks.length ? 'אלה המנגינות הקרובות ביותר למילים שכתבתם:' : 'לא מצאתי לפי המילים האלה. אפשר לנסות מילה כמו "רגוע", "שמח" או "מתח".'}; }
-      const T = a.picks.map(p => ({t: d.tunes.find(t => t.slug === p.slug), why: p.why})).filter(x => x.t); wait.remove(); const b = say(a.reply);
-      if (T.length) { const ul = el('ul', 'tunes'); T.forEach(x => { const li = row(x.t, name[x.t.group], about[x.t.group]); li.querySelector('.me').textContent = x.why; ul.append(li); }); b.append(ul); paint(); }
-      chat.push({role: 'assistant', text: a.reply, slugs: T.map(x => x.t.slug)}); busy = false; btn.removeAttribute('aria-disabled');
-      asked.style.scrollMarginTop = '90px'; asked.scrollIntoView({block: 'start', behavior: smooth()});
-    }
-    $('#agf').onsubmit = e => { e.preventDefault(); send(q.value); };
-    ex.querySelectorAll('button').forEach(b => b.onclick = () => { q.focus({preventScroll: true}); send(b.textContent); });
-    $('#agnew').onclick = () => { turn++; busy = false; btn.removeAttribute('aria-disabled'); chat = []; if (cur && log.contains(cur)) $('#bx').click(); log.replaceChildren(first); ex.hidden = false; $('#agnew').hidden = true; q.focus({preventScroll: true}); };
-    box.hidden = false;
   }
   fetch('melodies.json', {cache: 'no-cache'}).then(r => r.json()).then(d => {
     d.groups.forEach((g, i) => {
@@ -398,10 +337,10 @@ html.a11y-reduce-motion #intro{display:none!important}
     });
     $('#find').onsubmit = e => { e.preventDefault(); const t = document.querySelector('#groups .slide:not([hidden])'); if (q.value.trim() && t) t.scrollIntoView(); };
     $('#find').hidden = false;
-    agent(d, norm);
     const k = document.getElementById(location.hash.slice(1)); if (k) k.scrollIntoView();
   }).catch(() => { $('#groups').append(el('p', '', 'לא הצלחנו לטעון את המנגינות. כדאי לרענן את הדף.')); });
 })();
 </script>
+<script src="agent.js" defer></script>
 </body>
 </html>
