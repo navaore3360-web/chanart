@@ -1,0 +1,190 @@
+{
+ "groups": [
+  {
+   "id": "games",
+   "thin": "משחקים",
+   "bold": "וחדרי בריחה",
+   "desc": "נכנסים, מחפשים רמזים ומנסים לצאת.",
+   "from": "#3A0F2E",
+   "to": "#B23A6B"
+  },
+  {
+   "id": "learn",
+   "thin": "ללמוד",
+   "bold": "ולתרגל",
+   "desc": "אתרים לילדים, לנוער ולכיתה.",
+   "from": "#121F45",
+   "to": "#3E63B8"
+  },
+  {
+   "id": "place",
+   "thin": "קהילה",
+   "bold": "וחינוך",
+   "desc": "אתרים לבתי חב״ד ולבית ספר.",
+   "from": "#472806",
+   "to": "#A97A2C"
+  },
+  {
+   "id": "brands",
+   "thin": "חנויות",
+   "bold": "ומותגים",
+   "desc": "אתרים שמציגים מוצר, מקום או מותג.",
+   "from": "#0A3528",
+   "to": "#1B8462"
+  },
+  {
+   "id": "shows",
+   "thin": "סדרות",
+   "bold": "ותוכניות",
+   "desc": "הבית של הסיפורים והתוכניות.",
+   "from": "#052B34",
+   "to": "#0E8FA6"
+  }
+ ],
+ "sites": [
+  {
+   "group": "games",
+   "name": "ברחמון לכיתה",
+   "url": "https://barchamon-kita.navaore3360.workers.dev/",
+   "text": "חדר בריחה דיגיטלי לכל הכיתה, עם שעון של 40 דקות.",
+   "alt": "כיתה משחק",
+   "img": "logo:barchamon"
+  },
+  {
+   "group": "games",
+   "name": "ברחמון חב״ד לילדים",
+   "url": "https://barchamon-chabad-kids.navaore3360.workers.dev/",
+   "text": "חדר בריחה לילדים, ב-15 דקות.",
+   "alt": "חבד משחק",
+   "img": "logo:barchamon"
+  },
+  {
+   "group": "games",
+   "name": "ברחמון חב״ד לנשים",
+   "url": "https://barchamon-chabad-women.navaore3360.workers.dev/",
+   "text": "חדר בריחה לנשים, עם תיק חפצים ו-20 דקות על השעון.",
+   "alt": "חבד משחק",
+   "img": "logo:barchamon"
+  },
+  {
+   "group": "games",
+   "name": "מאמי־שן אימפוסיבל",
+   "url": "https://mami46.netlify.app/",
+   "text": "מטיילים בבית של מאמי בתלת ממד, מחדר לחדר.",
+   "alt": "משחק בית",
+   "img": ""
+  },
+  {
+   "group": "learn",
+   "name": "Word Quest",
+   "url": "https://english-quizchanaoire.levioir.chatgpt.site/",
+   "text": "בחנים, תרגול ומילון אישי באנגלית.",
+   "alt": "וורד קווסט אנגלית",
+   "img": "wordquest"
+  },
+  {
+   "group": "learn",
+   "name": "אותי־לי",
+   "url": "https://otili.netlify.app/",
+   "text": "אותיות, מספרים וניקוד לקטנים, עם משחקים וצלילים.",
+   "alt": "קריאה חשבון",
+   "img": "otili"
+  },
+  {
+   "group": "learn",
+   "name": "אידיש לעבעדיק",
+   "url": "https://yiddish-lebedik.levioir.chatgpt.site/",
+   "text": "לומדים אידיש ומשחקים, לגילאי 5 עד 15.",
+   "alt": "יידיש",
+   "img": "yiddish"
+  },
+  {
+   "group": "learn",
+   "name": "בינה יוצרת",
+   "url": "https://bina-yotzeret-course.levioir.chatgpt.site/",
+   "text": "קורס AI חווייתי לנערות.",
+   "alt": "בינה מלאכותית",
+   "img": "bina"
+  },
+  {
+   "group": "learn",
+   "name": "המחברות של KAVקל",
+   "url": "https://kavkal-notebooks.levioir.chatgpt.site/",
+   "text": "מחברות, תיקיות ופרויקטים במקום אחד.",
+   "alt": "קו קל קווקל",
+   "img": "notebooks"
+  },
+  {
+   "group": "learn",
+   "name": "KAVקל",
+   "url": "",
+   "text": "האתר של KAVקל.",
+   "alt": "קו קל קווקל",
+   "img": "logo:kavkal"
+  },
+  {
+   "group": "place",
+   "name": "חב״ד קריות",
+   "url": "https://chabad-krayot.netlify.app/",
+   "text": "תפילות, חינוך, קהילה ומה קורה בקריות.",
+   "alt": "חבד בית כנסת",
+   "img": "kraiot"
+  },
+  {
+   "group": "place",
+   "name": "בית חב״ד קריית חיים",
+   "url": "https://chabad-kiryat-chaim.levioir.chatgpt.site/site",
+   "text": "זמני שבת, תפילות, לוח חגים ושאל את הרב.",
+   "alt": "חבד בית כנסת",
+   "img": "chaim"
+  },
+  {
+   "group": "place",
+   "name": "שלהבות חב״ד קריית ביאליק",
+   "url": "https://shalhavot-kiryat-bialik.levioir.chatgpt.site/",
+   "text": "אתר הרשמה והיכרות לבית הספר.",
+   "alt": "חבד ביה״ס",
+   "img": "shalhavot"
+  },
+  {
+   "group": "brands",
+   "name": "ספל וחומר",
+   "url": "https://chana.levioir.chatgpt.site/sefel-vachomer/",
+   "text": "חנות קונספט של ספלי קרמיקה ומארזי מתנה.",
+   "alt": "קפה כוס",
+   "img": "sefel"
+  },
+  {
+   "group": "brands",
+   "name": "עתיקה",
+   "url": "https://atikaevents.netlify.app/",
+   "text": "הזמנת אירועים ותפריטים, לברית, לבר מצווה וליום הולדת.",
+   "alt": "אוכל מסעדה",
+   "img": "atika"
+  },
+  {
+   "group": "brands",
+   "name": "קורס הבדים של SHLEMA",
+   "url": "https://chana.levioir.chatgpt.site/course/",
+   "text": "מצגת קורס על בדים, איכות ופיתוח מוצר.",
+   "alt": "שלמה אופנה",
+   "img": "course"
+  },
+  {
+   "group": "shows",
+   "name": "קולאור",
+   "url": "",
+   "text": "סיפורים ופודקאסטים לילדים ולנוער.",
+   "alt": "פודקאסט",
+   "img": "logo:kolor"
+  },
+  {
+   "group": "shows",
+   "name": "תתחילו לזוז",
+   "url": "https://claude.ai/artifact/TVGRVTTdnCHwsmj8j6JigP",
+   "text": "הדף של הפרויקט \"תתחילו לזוז\".",
+   "alt": "ספורט",
+   "img": "logo:zuzu"
+  }
+ ]
+}
