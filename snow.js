@@ -2,14 +2,11 @@
 (() => {
   const root = document.documentElement, KEY = 'chanart_snow_v1', calm = () => matchMedia('(prefers-reduced-motion: reduce)').matches || root.classList.contains('a11y-reduce-motion');
   const st = document.createElement('style'); st.textContent = `
-#snow-btn{--b:calc(max(20px,env(safe-area-inset-bottom,0px)) + 72px);position:fixed;right:max(20px,env(safe-area-inset-right,0px));bottom:var(--b);z-index:118;width:58px;height:58px;border-radius:50%;border:0;padding:0;cursor:pointer;background:#06323B;color:#EAF6F8;display:grid;place-items:center;box-shadow:0 0 0 3px #fff,0 10px 26px rgba(0,0,0,.45);transition:transform .25s,background .25s,color .25s}
-#snow-btn:hover{transform:scale(1.07)}#snow-btn svg{width:32px;height:32px}#snow-btn:focus-visible{outline:3px solid #FFB000;outline-offset:4px}
-#snow-btn[aria-pressed=true]{background:#F7FCFF;color:#0B6F82;box-shadow:0 0 0 3px #19C3DC,0 10px 26px rgba(0,0,0,.45)}
+#snow-btn{position:fixed;right:max(20px,env(safe-area-inset-right,0px));top:calc(env(safe-area-inset-top,0px) + 92px);z-index:118;width:36px;height:36px;border-radius:50%;border:0;padding:0;cursor:pointer;background:#06323B;color:#EAF6F8;display:grid;place-items:center;box-shadow:0 0 0 2px #fff,0 6px 16px rgba(0,0,0,.35);transition:transform .25s,background .25s,color .25s}
+#snow-btn:hover{transform:scale(1.08)}#snow-btn svg{width:20px;height:20px}#snow-btn::after{content:"";position:absolute;inset:-5px;border-radius:50%}#snow-btn:focus-visible{outline:3px solid #FFB000;outline-offset:3px}
+#snow-btn[aria-pressed=true]{background:#F7FCFF;color:#0B6F82;box-shadow:0 0 0 2px #19C3DC,0 6px 16px rgba(0,0,0,.35)}
 #snow-cv{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:110;opacity:0;transition:opacity .9s}#snow-cv.on{opacity:1}
-body:has(#nl-badge-frame) #snow-btn{--b:164px}
-html.has-bar #snow-btn{--b:calc(max(12px,env(safe-area-inset-bottom,0px)) + 152px)}
-@media (max-width:760px){html.has-bar #snow-btn{--b:calc(max(12px,env(safe-area-inset-bottom,0px)) + 188px)}html.has-bar body:has(#nl-badge-frame) #snow-btn{--b:238px}}
-@media (max-width:760px){#snow-btn{width:48px;height:48px;margin-right:5px}#snow-btn svg{width:27px;height:27px}}
+@media (max-width:760px){#snow-btn{right:14px;top:calc(env(safe-area-inset-top,0px) + 86px)}}
 @media print{#snow-btn,#snow-cv{display:none!important}}`;
   document.head.append(st);
   const btn = document.createElement('button'); btn.id = 'snow-btn'; btn.type = 'button'; btn.setAttribute('aria-pressed', 'false');
@@ -17,22 +14,39 @@ html.has-bar #snow-btn{--b:calc(max(12px,env(safe-area-inset-bottom,0px)) + 152p
   const cv = document.createElement('canvas'); cv.id = 'snow-cv'; cv.setAttribute('aria-hidden', 'true'); document.body.append(btn, cv);
   const c = cv.getContext('2d'); let on = false, run = 0, W = 0, H = 0, F = [], last = 0, wind = 0, aim = 0, t0 = 0;
 
-  /* a soft flake, with a cool rim so it also shows on the light sections */
-  const soft = document.createElement('canvas'); soft.width = soft.height = 32;
-  { const s = soft.getContext('2d'), g = s.createRadialGradient(16, 16, 0, 16, 16, 16); g.addColorStop(0, '#fff'); g.addColorStop(.5, 'rgba(255,255,255,.95)'); g.addColorStop(.72, 'rgba(110,175,195,.8)'); g.addColorStop(1, 'rgba(150,200,214,0)'); s.fillStyle = g; s.fillRect(0, 0, 32, 32); }
-  const star = document.createElement('canvas'); star.width = star.height = 64;
-  { const s = star.getContext('2d'); s.translate(32, 32); s.lineCap = 'round'; [['rgba(70,145,168,.85)', 6.5], ['#fff', 3.4]].forEach(([k, w]) => { s.strokeStyle = k; s.lineWidth = w; for (let i = 0; i < 6; i++) { s.rotate(Math.PI / 3); s.beginPath(); s.moveTo(0, 0); s.lineTo(0, -27); s.moveTo(-7, -23); s.lineTo(0, -16); s.lineTo(7, -23); s.stroke(); } }); }
+  /* the colour under each part of the screen: light dots on dark, deep dots on light, in the background's own hue */
+  const CELL = 42, memo = new WeakMap(); let grid = [], cols = 0, looked = -1e9, moved = false;
+  const parse = s => [...s.matchAll(/rgba?\(([\d.]+)[, ]+([\d.]+)[, ]+([\d.]+)(?:[,/ ]+([\d.]+))?\)/g)].map(m => [+m[1], +m[2], +m[3], m[4] === undefined ? 1 : +m[4]]).filter(k => k[3] > .5);
+  const mean = L => [0, 1, 2].map(i => L.reduce((s, k) => s + k[i], 0) / L.length);
+  function under(e) {
+    for (; e && e.nodeType === 1; e = e.parentElement) {
+      if (memo.has(e)) { const m = memo.get(e); if (m) return m; continue; }
+      let k = null;
+      if (e.tagName === 'IMG' && e.complete && e.naturalWidth) { try { const q = document.createElement('canvas'); q.width = q.height = 1; const z = q.getContext('2d'); z.drawImage(e, 0, 0, 1, 1); const d = z.getImageData(0, 0, 1, 1).data; if (d[3] > 200) k = [d[0], d[1], d[2]]; } catch (_) {} }
+      else if (e.tagName === 'VIDEO') k = [20, 40, 46];
+      if (!k) { const s = getComputedStyle(e), txt = (s.backgroundClip || s.webkitBackgroundClip || '').includes('text'), g = !txt && s.backgroundImage.includes('gradient') ? parse(s.backgroundImage) : [], b = txt ? [] : parse(s.backgroundColor); k = g.length ? mean(g) : b.length ? b[0] : null; }
+      if (e.tagName !== 'IMG' || k) memo.set(e, k); if (k) return k;
+    }
+    return [3, 26, 31];
+  }
+  function ink([r, g, b]) {
+    r /= 255; g /= 255; b /= 255; const hi = Math.max(r, g, b), lo = Math.min(r, g, b), d = hi - lo, bright = .299 * r + .587 * g + .114 * b, grey = hi ? d / hi < .12 : true;
+    let h = grey || !d ? 190 : 60 * (hi === r ? ((g - b) / d + 6) % 6 : hi === g ? (b - r) / d + 2 : (r - g) / d + 4);
+    const s = .68, l = bright > .56 ? .36 : .93, A = s * Math.min(l, 1 - l), f = n => { const k = (n + h / 30) % 12; return 255 * (l - A * Math.max(-1, Math.min(k - 3, 9 - k, 1))); };
+    return [f(0), f(8), f(4)];
+  }
+  function look() { cols = Math.ceil(W / CELL); const rows = Math.ceil(H / CELL), out = []; for (let j = 0; j < rows; j++) for (let i = 0; i < cols; i++) out.push(ink(under(document.elementFromPoint(Math.min(W - 1, (i + .5) * CELL), Math.min(H - 1, (j + .5) * CELL))))); grid = out; }
+  const shade = f => grid[Math.max(0, Math.min(grid.length - 1, Math.floor(Math.max(0, f.y) / CELL) * cols + Math.max(0, Math.min(cols - 1, Math.floor(f.x / CELL)))))];
 
-  const flake = top => { const z = Math.random(); return {x: Math.random() * W, y: top ? -30 - Math.random() * H : Math.random() * H, z, s: 3 + z * z * 10, v: 28 + z * 62, p: Math.random() * 6.3, w: .5 + Math.random() * .9, star: z > .72 && Math.random() < .5, r: Math.random() * 6.3}; };
+  const flake = top => { const z = Math.random(); return {x: Math.random() * W, y: top ? -30 - Math.random() * H : Math.random() * H, z, s: 1.1 + z * z * 5.2, v: 26 + z * 60, p: Math.random() * 6.3, w: .5 + Math.random() * .9, k: null}; };
   const size = () => { W = cv.width = innerWidth; H = cv.height = innerHeight; const n = Math.round(Math.min(240, 60 + W * H / 6500)); while (F.length > n) F.pop(); while (F.length < n) F.push(flake(true)); };
   function draw(t) {
-    run = 0; const dt = Math.min(.05, (t - last) / 1000 || 0); last = t; if (document.hidden) return; c.clearRect(0, 0, W, H); wind += (aim - wind) * .02;
+    run = 0; const dt = Math.min(.05, (t - last) / 1000 || 0); last = t; if (document.hidden) return; c.clearRect(0, 0, W, H); if (t - looked > (moved ? 110 : 700)) { look(); looked = t; moved = false; } wind += (aim - wind) * .02;
     for (const f of F) {
-      f.y += f.v * dt; f.x += (Math.sin(t / 1000 * f.w + f.p) * 14 + wind * (.4 + f.z)) * dt; f.r += dt * .5 * f.w;
-      if (f.y > H + 20) Object.assign(f, flake(true), {y: -20}); if (f.x < -20) f.x = W + 20; if (f.x > W + 20) f.x = -20;
-      c.globalAlpha = .45 + f.z * .55;
-      if (f.star) { const q = f.s * 1.9; c.setTransform(Math.cos(f.r), Math.sin(f.r), -Math.sin(f.r), Math.cos(f.r), f.x, f.y); c.drawImage(star, -q / 2, -q / 2, q, q); c.setTransform(1, 0, 0, 1, 0, 0); }
-      else c.drawImage(soft, f.x - f.s / 2, f.y - f.s / 2, f.s, f.s);
+      f.y += f.v * dt; f.x += (Math.sin(t / 1000 * f.w + f.p) * 14 + wind * (.4 + f.z)) * dt;
+      if (f.y > H + 20) Object.assign(f, flake(true), {y: -12, k: null}); if (f.x < -20) f.x = W + 20; if (f.x > W + 20) f.x = -20;
+      const k = shade(f); if (!f.k) f.k = k.slice(); else for (let i = 0; i < 3; i++) f.k[i] += (k[i] - f.k[i]) * Math.min(1, dt * 9);
+      c.globalAlpha = .5 + f.z * .45; c.fillStyle = 'rgb(' + f.k.map(Math.round) + ')'; c.beginPath(); c.arc(f.x, f.y, f.s, 0, 6.2832); c.fill();
     }
     if (on || t - t0 < 1000) run = requestAnimationFrame(draw); else { c.clearRect(0, 0, W, H); F = []; }
   }
@@ -41,6 +55,7 @@ html.has-bar #snow-btn{--b:calc(max(12px,env(safe-area-inset-bottom,0px)) + 152p
     on = v; if (v) { size(); if (quiet) F.forEach(f => { f.y = Math.random() * H; }); } else t0 = performance.now(); cv.classList.toggle('on', v); go();
     btn.setAttribute('aria-pressed', v); btn.setAttribute('aria-label', 'שלג יורד'); btn.title = v ? 'לעצור את השלג' : 'להוריד שלג'; try { v ? sessionStorage.setItem(KEY, '1') : sessionStorage.removeItem(KEY); } catch (e) {}
   }
+  addEventListener('scroll', () => { moved = true; }, {passive: true, capture: true});
   btn.onclick = () => set(!on); addEventListener('resize', () => { if (on) size(); }); document.addEventListener('visibilitychange', go);
   addEventListener('pointermove', e => { if (e.pointerType !== 'touch') aim = (e.clientX / innerWidth - .5) * 60; }, {passive: true});
   let was = calm(); new MutationObserver(() => { const n = calm(); if (n && !was && on) set(false); was = n; }).observe(root, {attributes: true, attributeFilter: ['class']});
