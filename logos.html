@@ -308,12 +308,12 @@ html.a11y-reduce-motion #intro{display:none!important}
   addEventListener('hashchange', route);
   fetch('logos.json', {cache: 'no-cache'}).then(r => r.json()).then(d => {
     d.groups.forEach((g, i) => {
-      const L = d.logos.filter(l => l.group === g.id); if (!L.length) return; all.push(...L); G[g.id] = g.thin + ' ' + g.bold;
+      const L = d.logos.filter(l => l.group === g.id); if (!L.length) return; all.push(...L); G[g.id] = (g.thin + ' ' + g.bold).trim();
       const j = el('a', '', G[g.id]); j.href = '#' + g.id; $('#jump').append(j);
       const sec = el('section', 'slide' + (i % 2 ? '' : ' light')); sec.id = g.id; sec.setAttribute('aria-labelledby', g.id + '-h');
       const m = el('div', 'motif'); m.setAttribute('aria-hidden', 'true');
       const w = el('div', 'wrap'), h = el('div', 's-head'), h2 = el('h2', '', g.thin + ' '); h2.id = g.id + '-h'; h2.append(el('b', '', g.bold)); h.append(h2, el('p', '', g.desc));
-      const ul = el('ul', 'wall' + ({3: ' three', 4: ' four', 5: ' five'}[L.length] || '')); L.forEach(l => ul.append(card(l))); w.append(h, ul); sec.append(m, w); $('#groups').append(sec);
+      const ul = el('ul', 'wall' + ({2: ' four', 3: ' three', 4: ' four', 5: ' five'}[L.length] || '')); L.forEach(l => ul.append(card(l))); w.append(h, ul); sec.append(m, w); $('#groups').append(sec);
     });
     let t = 'light'; try { t = sessionStorage.getItem(KEY) || t; } catch (e) {} setTone(t);
     const k = document.getElementById(location.hash.slice(1)); if (k && k.matches('.slide')) k.scrollIntoView(); else route();
