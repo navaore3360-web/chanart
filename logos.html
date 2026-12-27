@@ -52,6 +52,13 @@ h1{font-size:clamp(44px,7vw,92px);line-height:1.08}h1 b{font-weight:700;color:va
 .s-head h2{font-size:clamp(34px,4.6vw,60px);line-height:1.12;color:var(--ink)}.s-head h2 b{font-weight:700;color:var(--cyan-lt)}
 .s-head p{margin:8px 0 0;color:var(--ink-2);font-size:18px}
 
+.find{max-width:560px;margin:30px auto 0;text-align:center}
+.find label{display:block;font-weight:600;margin-bottom:8px;color:var(--ink)}
+.find input{width:100%;box-sizing:border-box;min-height:56px;border:1.5px solid var(--cyan);border-radius:999px;background:rgba(2,15,18,.6);color:#fff;font:500 18px/1.3 var(--f-body);padding:10px 26px;text-align:right}
+.find input::placeholder{color:#A9CBD2;opacity:1}
+.find input::-webkit-search-cancel-button{cursor:pointer;filter:invert(1) brightness(2)}
+.find p{min-height:1.6em;margin:10px 0 0!important;font-size:16px;color:var(--ink-2)}
+.find{width:100%;margin-top:14px}.find[hidden],.logo[hidden],#groups .slide[hidden],.jump[hidden]{display:none!important}
 .tone{display:inline-flex;padding:4px;border-radius:999px;box-shadow:inset 0 0 0 1.5px rgba(143,230,240,.45);background:rgba(2,15,18,.45);margin-top:10px}
 .tone button{border:0;background:none;color:#EAF6F8;border-radius:999px;min-height:44px;padding:8px 20px;font-weight:600;font-size:16px;cursor:pointer;transition:background .3s,color .3s}
 .tone button[aria-pressed=true]{background:var(--grad);color:#062B33}
@@ -161,6 +168,11 @@ html.a11y-reduce-motion #intro{display:none!important}
   <h1>מרחב <b>הלוגואים</b></h1>
   <p>כל לוגו מספר סיפור. לוחצים על לוגו כדי לראות אותו בגדול, עם הצבעים שלו והסרטון שלו.</p>
   <div class="tone" role="group" aria-label="הרקע של הלוגואים"><button type="button" data-tone="light" aria-pressed="true">רקע בהיר</button><button type="button" data-tone="dark" aria-pressed="false">רקע כהה</button></div>
+  <form class="find" id="find" role="search" hidden>
+    <label for="q">חיפוש לוגו</label>
+    <input id="q" type="search" autocomplete="off" spellcheck="false" aria-describedby="qn" placeholder="שם, נושא או צבע">
+    <p id="qn" role="status"></p>
+  </form>
   <nav class="jump" id="jump" aria-label="קבוצות הלוגואים"></nav>
 </div></section>
 <div id="groups"><noscript><p style="padding:40px;text-align:center">כדי לראות את הלוגואים צריך להפעיל JavaScript בדפדפן.</p></noscript></div>
@@ -313,8 +325,25 @@ html.a11y-reduce-motion #intro{display:none!important}
       const sec = el('section', 'slide' + (i % 2 ? '' : ' light')); sec.id = g.id; sec.setAttribute('aria-labelledby', g.id + '-h');
       const m = el('div', 'motif'); m.setAttribute('aria-hidden', 'true');
       const w = el('div', 'wrap'), h = el('div', 's-head'), h2 = el('h2', '', g.thin + ' '); h2.id = g.id + '-h'; h2.append(el('b', '', g.bold)); h.append(h2, el('p', '', g.desc));
-      const ul = el('ul', 'wall' + ({2: ' four', 3: ' three', 4: ' four', 5: ' five'}[L.length] || '')); L.forEach(l => ul.append(card(l))); w.append(h, ul); sec.append(m, w); $('#groups').append(sec);
+      const ul = el('ul', 'wall' + ({2: ' four', 3: ' three', 4: ' four', 5: ' five'}[L.length] || '')); L.forEach(l => { const li = card(l); li._l = l; ul.append(li); }); w.append(h, ul); sec.append(m, w); $('#groups').append(sec);
     });
+    // search: name, Hebrew spelling, story, colour names and codes, group
+    const norm = x => x.toLowerCase().replace(/["'״׳”“’‘`#\-_.]/g, '').replace(/\s+/g, ' ').trim(), q = $('#q'), note = $('#qn');
+    q.addEventListener('input', () => {
+      const words = norm(q.value).split(' ').filter(Boolean), tight = l => norm(l.name).replace(/ /g, ''), key = words.join(''), named = words.length > 1 && all.some(l => tight(l).includes(key)); let n = 0;
+      document.querySelectorAll('#groups .slide').forEach(sec => {
+        let any = 0;
+        sec.querySelectorAll('.logo').forEach(li => {
+          const l = li._l, hay = norm([l.name, l.id, l.alt, l.text, G[l.group], ...l.colors.map(c => c.name + ' ' + c.hex)].join(' '));
+          const hit = named ? tight(l).includes(key) : words.every(w => hay.includes(w)); li.hidden = !hit; if (hit) any++;
+        });
+        sec.hidden = !any; n += any;
+      });
+      $('#jump').hidden = !!words.length;
+      note.textContent = !words.length ? '' : n === 0 ? 'לא נמצא לוגו כזה. אפשר לנסות מילה אחרת.' : n === 1 ? 'נמצא לוגו אחד' : 'נמצאו ' + n + ' לוגואים';
+    });
+    $('#find').onsubmit = e => { e.preventDefault(); const f = document.querySelector('#groups .slide:not([hidden])'); if (q.value.trim() && f) f.scrollIntoView(); };
+    $('#find').hidden = false;
     let t = 'light'; try { t = sessionStorage.getItem(KEY) || t; } catch (e) {} setTone(t);
     const k = document.getElementById(location.hash.slice(1)); if (k && k.matches('.slide')) k.scrollIntoView(); else route();
   }).catch(() => { $('#groups').append(el('p', '', 'לא הצלחנו לטעון את הלוגואים. כדאי לרענן את הדף.')); });
