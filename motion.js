@@ -53,7 +53,7 @@ html.a11y-reduce-motion :is(.mo-ring,.mo-dot),html:is(.a11y-cursor-big,.a11y-cur
   }
 
   /* what rises on scroll; only things still below the screen, so nothing visible blinks */
-  const RISE = '.s-head,.pal,.tune,.slide tbody tr,.slide details,.lic,.shelf,.page .prof,.page .wall>li,main.mo-text>*', CARDS = '.pal,.tune';
+  const RISE = '.s-head,.pal,.tune,.logo,.slide tbody tr,.slide details,.lic,.shelf,.page .prof,.page .wall>li,main.mo-text>*', CARDS = '.pal,.tune';
   const show = new IntersectionObserver(es => es.forEach(e => { if (!e.isIntersecting) return; const t = e.target; show.unobserve(t); t.classList.add('mo-in'); setTimeout(() => { t.classList.remove('mo-rv', 'mo-in'); t.style.removeProperty('--mo-d'); }, 1300); }), {rootMargin: '0px 0px -6% 0px'});
   const seen = new WeakSet();
   const each = (n, s, f) => { if (n.matches(s)) f(n); n.querySelectorAll(s).forEach(f); };

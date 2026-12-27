@@ -279,7 +279,9 @@ footer{background:#020F12;color:var(--ink-3);font-size:14px;border-top:1px solid
 .lap .run>span.pl{padding:0;gap:0;align-items:stretch;border:0}.lap .pl i{flex:1}.lap .rows.cl{opacity:.9}
 @media (max-width:560px){nav.main a.mel{display:none!important}}
 .lap .mu .run>span{font-size:clamp(18px,3.9cqw,36px)}
-@media (min-width:1040px){.fontspace .lap:nth-child(3){grid-column:1/-1;max-width:calc(50% - 36px)}}
+.lap .rows.lg{opacity:.95}.lap .lg .run>span{height:clamp(84px,19cqw,176px);gap:0;padding:0;border:0}.lap .lg .run>span>span{flex:1;height:100%;display:grid;place-items:center;padding:2.4cqw 4cqw}.lap .lg img{width:100%;height:100%;object-fit:contain;min-height:0;min-width:0}
+@media (max-width:1140px){nav.main{gap:18px}}
+@media (max-width:960px){nav.main a:not(.keep){display:none}}
 @keyframes fsrun{to{transform:translateY(-50%)}}
 .lap .mid{position:relative;display:flex;flex-direction:column;align-items:center;gap:clamp(14px,2.8cqw,28px);padding:clamp(22px,6cqw,56px) clamp(26px,10cqw,96px);text-align:center;background:radial-gradient(closest-side,rgba(3,26,31,.97) 40%,rgba(3,26,31,.82) 70%,rgba(3,26,31,0))}
 .lap h2{margin:0;font-family:var(--f-head);font-weight:300;font-size:clamp(32px,8.6cqw,72px);line-height:1.1}
@@ -417,6 +419,7 @@ if(rm||seen||/[?&]nointro/.test(location.search))document.documentElement.classL
       <a class="keep" href="fonts.html">פונטים</a>
       <a class="keep" href="colors.html">צבעים</a>
       <a class="keep mel" href="melodies.html">מנגינות</a>
+      <a class="keep mel" href="logos.html">לוגואים</a>
     </nav>
     <a class="btn btn-glow btn-sm wa-link magnetic" href="https://wa.me/972524239775" target="_blank" rel="noopener"><span class="in">רוצים סרטון?</span></a>
   </div>
@@ -549,6 +552,13 @@ if(rm||seen||/[?&]nointro/.test(location.search))document.documentElement.classL
       </span></span>
       <span class="base" aria-hidden="true"></span>
     </a>
+    <a class="lap reveal" href="logos.html" style="--dl:.12s">
+      <span class="lid"><span class="scr">
+        <span class="rows lg" aria-hidden="true"><span class="run"><span><span style="background:#F8EEDF"><img src="logos/kolor-t.webp" alt="" loading="lazy" decoding="async"></span><span style="background:#EFF8DC"><img src="logos/over-t.webp" alt="" loading="lazy" decoding="async"></span></span><span><span style="background:#FCEFDE"><img src="logos/sefel-t.webp" alt="" loading="lazy" decoding="async"></span><span style="background:#FFF0E9"><img src="logos/wordquest-t.webp" alt="" loading="lazy" decoding="async"></span></span><span><span style="background:#FBF1DC"><img src="logos/podcastanya-t.webp" alt="" loading="lazy" decoding="async"></span><span style="background:#FFE9F0"><img src="logos/shura-t.webp" alt="" loading="lazy" decoding="async"></span></span><span><span style="background:#FBEDE4"><img src="logos/zuzu-t.webp" alt="" loading="lazy" decoding="async"></span><span style="background:#CDE8F6"><img src="logos/spinnes-t.webp" alt="" loading="lazy" decoding="async"></span></span><span><span style="background:#E9F0E6"><img src="logos/kavkal-t.webp" alt="" loading="lazy" decoding="async"></span><span style="background:#FEF9ED"><img src="logos/otili-t.webp" alt="" loading="lazy" decoding="async"></span></span><span><span style="background:#FDF1E6"><img src="logos/chocolock-t.webp" alt="" loading="lazy" decoding="async"></span><span style="background:#FBF0F5"><img src="logos/veod-t.webp" alt="" loading="lazy" decoding="async"></span></span><span><span style="background:#F8EEDF"><img src="logos/kolor-t.webp" alt="" loading="lazy" decoding="async"></span><span style="background:#EFF8DC"><img src="logos/over-t.webp" alt="" loading="lazy" decoding="async"></span></span><span><span style="background:#FCEFDE"><img src="logos/sefel-t.webp" alt="" loading="lazy" decoding="async"></span><span style="background:#FFF0E9"><img src="logos/wordquest-t.webp" alt="" loading="lazy" decoding="async"></span></span><span><span style="background:#FBF1DC"><img src="logos/podcastanya-t.webp" alt="" loading="lazy" decoding="async"></span><span style="background:#FFE9F0"><img src="logos/shura-t.webp" alt="" loading="lazy" decoding="async"></span></span><span><span style="background:#FBEDE4"><img src="logos/zuzu-t.webp" alt="" loading="lazy" decoding="async"></span><span style="background:#FFF6D9"><img src="logos/spinnes-t.webp" alt="" loading="lazy" decoding="async"></span></span><span><span style="background:#E9F0E6"><img src="logos/kavkal-t.webp" alt="" loading="lazy" decoding="async"></span><span style="background:#FEF9ED"><img src="logos/otili-t.webp" alt="" loading="lazy" decoding="async"></span></span><span><span style="background:#FDF1E6"><img src="logos/chocolock-t.webp" alt="" loading="lazy" decoding="async"></span><span style="background:#FBF0F5"><img src="logos/veod-t.webp" alt="" loading="lazy" decoding="async"></span></span></span></span>
+        <span class="mid"><h2>מרחב <b>הלוגואים</b></h2><span class="btn btn-glow"><span class="in">לכניסה</span></span></span>
+      </span></span>
+      <span class="base" aria-hidden="true"></span>
+    </a>
   </div>
 </section>
 </main>
@@ -556,7 +566,7 @@ if(rm||seen||/[?&]nointro/.test(location.search))document.documentElement.classL
 <footer>
   <div class="wrap">
     <span>© <span id="yr"></span> CHANART · אומנות שפוגשת בינה</span>
-    <span><a class="link" href="videos.html">סרטונים</a> · <a class="link" href="fonts.html">פונטים</a> · <a class="link" href="colors.html">צבעים</a> · <a class="link" href="melodies.html">מנגינות</a> · <a class="link" href="accessibility.html">הצהרת נגישות</a></span>
+    <span><a class="link" href="videos.html">סרטונים</a> · <a class="link" href="fonts.html">פונטים</a> · <a class="link" href="colors.html">צבעים</a> · <a class="link" href="melodies.html">מנגינות</a> · <a class="link" href="logos.html">לוגואים</a> · <a class="link" href="accessibility.html">הצהרת נגישות</a></span>
   </div>
 </footer>
 
