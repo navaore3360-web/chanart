@@ -583,7 +583,7 @@ if(rm||seen||/[?&]nointro/.test(location.search))document.documentElement.classL
 
 <dialog class="lb" id="lb" aria-labelledby="lbTitle">
   <div class="lb-inner">
-    <div class="lb-top"><div><small id="lbCat"></small><h2 id="lbTitle"></h2></div><button class="lb-close" id="lbClose" type="button" aria-label="סגירה"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" stroke="#fff" stroke-width="2" stroke-linecap="round"/></svg></button></div>
+    <div class="lb-top"><div><small id="lbCat"></small><h2 id="lbTitle"></h2><p id="lbCredit" dir="auto" style="margin:4px 0 0;font-size:13px;opacity:.8" hidden></p></div><button class="lb-close" id="lbClose" type="button" aria-label="סגירה"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" stroke="#fff" stroke-width="2" stroke-linecap="round"/></svg></button></div>
     <div class="lb-media"><video id="lbVideo" controls playsinline preload="metadata"></video></div>
     <div class="lb-nav"><button type="button" id="lbPrev">→ הקודם</button><span id="lbPos" class="ltr"></span><button type="button" id="lbNext">הבא ←</button></div>
   </div>
@@ -839,7 +839,7 @@ if(rm||seen||/[?&]nointro/.test(location.search))document.documentElement.classL
   const grid = $('#grid');
   const fmt = s => { s = Math.round(s || 0); return Math.floor(s / 60) + ':' + String(s % 60).padStart(2, '0'); };
   const isNew = d => d && (Date.now() - new Date(d).getTime()) < 14 * 864e5;
-  const CATS = ['בית ספר', 'אתר בחנים', 'סרטוני שיווק', 'משפחה', 'בית כנסת, בית חב״ד ושליחות', 'CHANART', 'סרטונים Chat GPT', 'קולאור', 'פודקסתניא', 'שורה אחרונה', 'שונה'];
+  const CATS = ['בית ספר', 'אתר בחנים', 'סרטוני שיווק', 'משפחה', 'בית כנסת, בית חב״ד ושליחות', 'CHANART', 'סרטונים Chat GPT', 'קולאור', 'פודקסתניא', 'שורה אחרונה', 'למד', 'שונה'];
   const catOf = v => CATS.includes(v.category) ? v.category : 'שונה';
 
   function renderGrid() {
@@ -881,7 +881,7 @@ if(rm||seen||/[?&]nointro/.test(location.search))document.documentElement.classL
   const lb = $('#lb'), lv = $('#lbVideo'); let cur = 0;
   function show(i) {
     cur = (i + list.length) % list.length; const v = list[cur];
-    $('#lbTitle').textContent = v.title; $('#lbCat').textContent = v.category;
+    $('#lbTitle').textContent = v.title; $('#lbCat').textContent = v.category; $('#lbCredit').textContent = v.credit || ''; $('#lbCredit').hidden = !v.credit;
     $('#lbPos').textContent = (cur + 1) + ' / ' + list.length;
     lv.poster = v.poster; lv.src = v.video; lv.play().catch(() => {});
     history.replaceState(null, '', '#' + v.id);

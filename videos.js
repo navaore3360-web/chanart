@@ -12,6 +12,7 @@
     ['שורה אחרונה', 'shura', ''],
     ['בית כנסת, בית חב״ד ושליחות', 'chabad', 'פעילות, שיירות ושליחות'],
     ['בית ספר', 'school', 'סיכומים, קליפים וסרטוני לימוד'],
+    ['למד', 'lamed', 'פשוט להבין. פשוט לעבור.'],
     ['אתר בחנים', 'quiz', 'וורד קווסט'],
     ['סרטוני שיווק', 'ads', 'סרטונים שמספרים על מוצר או על אירוע'],
     ['סרטונים Chat GPT', 'chatgpt', 'סרטונים שנוצרו עם Chat GPT'],
@@ -139,7 +140,7 @@
   /* the title sits beside the video when there is room for it, and above it when the video is wide */
   const shape = r => { if (!(r > 0)) return; pl.style.setProperty('--ar', r); pl.classList.toggle('wide', r > .8 && (innerWidth - innerHeight * r) / 2 < 280); };
   function play(v) {
-    now = null; $('#plT').textContent = v.title; $('#plC').textContent = v.ch.name; $('#plC').href = $('#plA').href = '#' + v.ch.id; $('#plA img').src = v.ch.list[0].poster;
+    now = null; $('#plT').textContent = v.title; $('#plCr').textContent = v.credit || ''; $('#plCr').hidden = !v.credit; $('#plC').textContent = v.ch.name; $('#plC').href = $('#plA').href = '#' + v.ch.id; $('#plA img').src = v.ch.list[0].poster;
     shape(v.orientation === 'horizontal' ? 16 / 9 : 9 / 16);
     $('#plBd').style.backgroundImage = 'url("' + v.poster + '")';
     $('#plW').href = 'https://wa.me/972524239775?text=' + encodeURIComponent('היי חנה, ראיתי באתר את הסרטון "' + v.title + '" ורציתי לכתוב לך: ');

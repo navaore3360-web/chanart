@@ -1,5 +1,17 @@
 [
  {
+  "id": "lamed-warning-signs",
+  "title": "למד: תמרורי אזהרה",
+  "category": "למד",
+  "duration": 79.7,
+  "orientation": "vertical",
+  "video": "media/lamed-warning-signs.mp4",
+  "poster": "media/lamed-warning-signs.jpg",
+  "added": "2026-12-28T18:43:36Z",
+  "source_md5": "eeca22e14783c2bd30de73b4c352f110",
+  "credit": "מנגינה: Easy Lemon, Kevin MacLeod (incompetech.com), CC BY 4.0 · פונט: סיון שדה, אות.חיים"
+ },
+ {
   "id": "gpt-hanan-time",
   "title": "חנן החנון ומכונת הזמן",
   "category": "סרטונים Chat GPT",
