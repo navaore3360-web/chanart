@@ -1,5 +1,28 @@
 [
  {
+  "id": "lamed-red-circle",
+  "title": "למד: עיגול אדום",
+  "category": "למד",
+  "duration": 61.1,
+  "orientation": "vertical",
+  "video": "media/lamed-red-circle.mp4",
+  "poster": "media/lamed-red-circle.jpg",
+  "added": "2026-12-30T20:34:22Z",
+  "source_md5": "ce2b53295d8ae0a2df4ea3366697a58c",
+  "credit": "מנגינה: Easy Lemon, Kevin MacLeod (incompetech.com), CC BY 4.0 · פונט: סיון שדה, אות.חיים"
+ },
+ {
+  "id": "chumash-20-tevet",
+  "title": "חומש וספר המצוות לילדים: כ׳ טבת",
+  "category": "קולאור",
+  "duration": 167.6,
+  "orientation": "vertical",
+  "video": "media/chumash-20-tevet.mp4",
+  "poster": "media/chumash-20-tevet.jpg",
+  "added": "2026-12-30T20:31:37Z",
+  "source_md5": "ceef0d86df9860c53efc4f3ef2ec3252"
+ },
+ {
   "id": "lamed-warning-signs",
   "title": "למד: תמרורי אזהרה",
   "category": "למד",
