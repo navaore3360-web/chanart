@@ -1,5 +1,16 @@
 [
  {
+  "id": "gpt-hanan-art",
+  "title": "חנן החנון: אומנות שפוגשת בינה",
+  "category": "סרטונים Chat GPT",
+  "duration": 28.0,
+  "orientation": "vertical",
+  "video": "media/gpt-hanan-art.mp4",
+  "poster": "media/gpt-hanan-art.jpg",
+  "added": "2026-12-30T21:20:10Z",
+  "source_md5": "5cd97646d4efd3657158548f662b6f54"
+ },
+ {
   "id": "lamed-red-circle",
   "title": "למד: עיגול אדום",
   "category": "למד",
