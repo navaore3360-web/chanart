@@ -1,5 +1,16 @@
 [
  {
+  "id": "kings-1-ch-2-3",
+  "title": "מלכים א׳: פרקים ב׳ ו-ג׳",
+  "category": "בית ספר",
+  "duration": 519.4,
+  "orientation": "vertical",
+  "video": "media/kings-1-ch-2-3.mp4",
+  "poster": "media/kings-1-ch-2-3.jpg",
+  "added": "2026-12-31T15:20:07Z",
+  "source_md5": "cea3ffcbfe05e5771544cde17197e031"
+ },
+ {
   "id": "gpt-hanan-art",
   "title": "חנן החנון: אומנות שפוגשת בינה",
   "category": "סרטונים Chat GPT",
