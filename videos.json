@@ -1,5 +1,38 @@
 [
  {
+  "id": "chumash-21-tevet",
+  "title": "חומש יומי לילדים: כ״א טבת",
+  "category": "קולאור",
+  "duration": 177.3,
+  "orientation": "vertical",
+  "video": "media/chumash-21-tevet.mp4",
+  "poster": "media/chumash-21-tevet.jpg",
+  "added": "2026-12-31T19:59:56Z",
+  "source_md5": "8525a64e9514940dbb79a14a7b6557d9"
+ },
+ {
+  "id": "mitzvot-21-tevet",
+  "title": "ספר המצוות לילדים: כ״א טבת",
+  "category": "קולאור",
+  "duration": 62.3,
+  "orientation": "vertical",
+  "video": "media/mitzvot-21-tevet.mp4",
+  "poster": "media/mitzvot-21-tevet.jpg",
+  "added": "2026-12-31T19:59:09Z",
+  "source_md5": "5fa1499b4c90f0c231fd67598e6546b2"
+ },
+ {
+  "id": "tanya-21-tevet",
+  "title": "תניא יומי לילדים: כ״א טבת",
+  "category": "קולאור",
+  "duration": 123.6,
+  "orientation": "vertical",
+  "video": "media/tanya-21-tevet.mp4",
+  "poster": "media/tanya-21-tevet.jpg",
+  "added": "2026-12-31T19:58:43Z",
+  "source_md5": "cb4e6521989cb15b943666bd6f3b82a2"
+ },
+ {
   "id": "v-20261231-195739",
   "title": "אותי־לי: איך קוראים תרגיל?",
   "category": "אותי־לי",
