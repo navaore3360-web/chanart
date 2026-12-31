@@ -287,7 +287,7 @@ html.a11y-font .sample,html.a11y-font .my,html.a11y-font .named{font-family:var(
     const td = el('td', 't-my'); let full = false;
     const dress = x => { if (f.pending) { x.style.fontFamily = 'var(--f-head)'; x.style.fontWeight = 700; return x; }
       if (!full) { full = true; loadAll(f); }
-      x.style.setProperty('--ff', fam); x.style.fontFamily = fam + (f.heOnly ? ', Rubik' : '') + ', sans-serif'; x.style.fontWeight = f.weight || 400; if (f.scale) x.style.setProperty('--sc', f.scale); return x; };
+      x.style.setProperty('--ff', fam); x.style.fontFamily = fam + (f.heOnly || f.enOnly ? ', Rubik' : '') + ', sans-serif'; x.style.fontWeight = f.weight || 400; if (f.scale) x.style.setProperty('--sc', f.scale); return x; };
     const show = () => {
       const v = mine[f.name] || f.nick || ''; tr._name = v; let b;
       if (v) { b = dress(el('button', 'named', v)); b.setAttribute('aria-label', v + ', השם של הפונט ' + f.name + '. לחיצה לשינוי'); b.title = 'לחיצה לשינוי השם'; }
@@ -345,15 +345,15 @@ html.a11y-font .sample,html.a11y-font .my,html.a11y-font .named{font-family:var(
     const tr = el('tr'), fam = '"' + f.name + '"'; tr._f = f;
     if (f.pending) { const td = el('td'), s = el('span', 'soon'); td.colSpan = 2; s.append('דוגמה של הפונט תתווסף בהמשך'); td.append(s); tr.append(td); }
     else [['en', EN, 'en'], ['he', HE, 'he']].forEach(([c, txt, lang]) => {
-      const td = el('td'), s = el('span', 'sample ' + c, txt); s.lang = lang; s.style.setProperty('--ff', fam); s.style.fontFamily = fam + (f.heOnly ? ', Rubik' : '') + ', sans-serif';
+      const td = el('td'), s = el('span', 'sample ' + c, txt); s.lang = lang; s.style.setProperty('--ff', fam); s.style.fontFamily = fam + (f.heOnly || f.enOnly ? ', Rubik' : '') + ', sans-serif';
       if (f.weight) s.style.fontWeight = f.weight;
-      if (f.scale && !(f.heOnly && c === 'en')) s.style.setProperty('--sc', f.scale); td.append(s); tr.append(td);
+      if (f.scale && !(f.heOnly && c === 'en') && !(f.enOnly && c === 'he')) s.style.setProperty('--sc', f.scale); td.append(s); tr.append(td);
     });
     tr.append(nameCell(f, fam, tr));
     const td = el('td', 't-nm'), box = el('div', 'nm'), b = el('button', 'copy', 'העתקה'); b.type = 'button'; b.setAttribute('aria-label', 'העתקת השם ' + f.name);
-    b.onclick = () => copy(f.name, b); const nb = el('div'); nb.append(el('span', 'name', f.name)); const note = [f.weight && !f.file ? 'משקל ' + f.weight : '', f.heOnly ? 'עברית בלבד' : ''].filter(Boolean).join(' · '); if (note) nb.append(el('span', 'wt', note)); box.append(b, nb); td.append(box); tr.append(td);
+    b.onclick = () => copy(f.name, b); const nb = el('div'); nb.append(el('span', 'name', f.name)); const note = [f.weight && !f.file ? 'משקל ' + f.weight : '', f.heOnly ? 'עברית בלבד' : f.enOnly ? 'אנגלית בלבד' : ''].filter(Boolean).join(' · '); if (note) nb.append(el('span', 'wt', note)); box.append(b, nb); td.append(box); tr.append(td);
     if (f.pending) return tr;
-    near(tr).then(() => load(f)).then(() => document.fonts.load((f.weight || 400) + ' 40px ' + fam, f.heOnly ? HE : EN + HE)).then(r => { if (!r.length) throw 0; tr.dataset.loaded = '1'; })
+    near(tr).then(() => load(f)).then(() => document.fonts.load((f.weight || 400) + ' 40px ' + fam, f.heOnly ? HE : f.enOnly ? EN : EN + HE)).then(r => { if (!r.length) throw 0; tr.dataset.loaded = '1'; })
       .catch(() => td.append(el('span', 'fail', 'הפונט לא נטען כרגע, הדוגמה מוצגת בפונט אחר.')));
     return tr;
   }

@@ -754,6 +754,12 @@
    "alt": "שופר",
    "file": "fonts/shofar.ttf",
    "scale": 1.05
+  },
+  {
+   "name": "Great Vibes",
+   "group": "hand",
+   "alt": "גרייט וייבס",
+   "enOnly": true
   }
  ]
 }
