@@ -191,7 +191,7 @@ h2 b{font-weight:700;color:var(--cyan-lt)}
 .odo{position:relative;display:block;text-align:center;text-decoration:none;color:var(--ink-2);padding:26px 12px 22px;border-radius:var(--r);background:var(--surface);box-shadow:inset 0 0 0 1px var(--line);overflow:hidden;transition:box-shadow .4s,transform .4s var(--ease)}
 .odo:hover{transform:translateY(-4px);box-shadow:inset 0 0 0 1px var(--cyan)}
 .odo b{display:flex;direction:ltr;justify-content:center;height:1.16em;overflow:hidden;font-family:var(--f-head);font-weight:700;font-size:clamp(46px,5.6vw,80px);line-height:1.16;font-variant-numeric:tabular-nums;-webkit-mask:linear-gradient(transparent,#000 14%,#000 86%,transparent);mask:linear-gradient(transparent,#000 14%,#000 86%,transparent)}
-.odo .reel{display:block;min-width:.64em;will-change:transform}
+.odo .reel{display:block;min-width:.64em}
 .odo .reel i{display:block;height:1.16em;font-style:normal;background:linear-gradient(180deg,var(--cyan-lt),var(--cyan));-webkit-background-clip:text;background-clip:text;color:transparent}
 .odo .nm{display:block;margin-top:8px;font-size:17px}
 .odo::after{content:"";position:absolute;bottom:0;left:0;right:0;height:3px;background:var(--gold-grad);transform:scaleX(0)}
@@ -849,7 +849,7 @@ if(rm||seen||/[?&]nointro/.test(location.search))document.documentElement.classL
     const r = s.getBoundingClientRect(); s.style.setProperty('--gx', (e.clientX - r.left) + 'px'); s.style.setProperty('--gy', (e.clientY - r.top) + 'px');
   }));
 
-  /* CHANART in numbers: every digit is a reel that spins and lands, one tile after another.
+  /* CHANART in numbers: every number races like a stopwatch and stops on the result, one tile after another.
      The numbers come from the same lists the pages use, so they stay right when something is added. */
   const setOdo = (a, n) => {
     a.dataset.v = n; a.setAttribute('aria-label', n + ' ' + a.querySelector('.nm').textContent);
@@ -857,16 +857,14 @@ if(rm||seen||/[?&]nointro/.test(location.search))document.documentElement.classL
   };
   const rollOdo = (a, wait = 0) => {
     if (!a.dataset.v || a.classList.contains('rolling')) return;
-    const reels = [...a.querySelectorAll('.reel')], ds = [...a.dataset.v];
-    const land = () => { reels.forEach((r, k) => { r.getAnimations().forEach(m => m.cancel()); r.innerHTML = '<i>' + ds[k] + '</i>'; }); a.classList.remove('rolling'); a.classList.add('done'); };
+    const cells = [...a.querySelectorAll('.reel i')], len = cells.length, n = +a.dataset.v;
+    const show = v => { const t = String(v % 10 ** len).padStart(len, '0'); cells.forEach((c, k) => { if (c.textContent !== t[k]) c.textContent = t[k]; }); };
+    const land = () => { show(n); a.classList.remove('rolling'); a.classList.add('done'); };
     if (motionOff()) return land();
-    a.classList.remove('done'); a.classList.add('rolling');
-    Promise.all(reels.map((r, k) => {
-      const steps = 20 + k * 10 + +ds[k]; // whole turns, then the digit itself
-      r.innerHTML = Array.from({length: steps + 1}, (_, x) => '<i>' + x % 10 + '</i>').join('') + '<i>' + (+ds[k] + 1) % 10 + '</i>';
-      const end = -100 * steps / (steps + 2);
-      return r.animate([{transform: 'none'}, {transform: 'translateY(' + end + '%)'}], {duration: 1700 + k * 450, delay: wait, easing: 'cubic-bezier(.16,.84,.3,1.012)', fill: 'both'}).finished;
-    })).then(land, land);
+    a.classList.remove('done'); a.classList.add('rolling'); show(0);
+    const total = 10 ** len + n, ms = 1300, t0 = performance.now() + wait; // one full lap of the clock, then on to the number
+    const tick = now => { const p = (now - t0) / ms; if (p >= 1) return land(); if (p > 0) show(Math.floor(p * total)); requestAnimationFrame(tick); };
+    requestAnimationFrame(tick);
   };
   const LISTS = {logos: ['logos.json', d => d.logos.length], sites: ['sites.json', d => d.sites.length], tunes: ['melodies.json', d => d.tunes.length], pal: ['colors.json', d => d.palettes.length]};
   const getList = f => fetch(f, {cache: 'no-cache'}).then(r => { if (!r.ok) throw f; return r.json(); });
