@@ -1,5 +1,27 @@
 [
  {
+  "id": "v-20261231-192541",
+  "title": "אותי־לי: מה זה חיבור?",
+  "category": "אותי־לי",
+  "duration": 84.1,
+  "orientation": "vertical",
+  "video": "media/v-20261231-192541.mp4",
+  "poster": "media/v-20261231-192541.jpg",
+  "added": "2026-12-31T17:26:09Z",
+  "source_md5": "4cf686e50439ef256d16e6dcf467f292"
+ },
+ {
+  "id": "v-20261231-192210",
+  "title": "אותי־לי: קמץ ופתח",
+  "category": "אותי־לי",
+  "duration": 110.8,
+  "orientation": "vertical",
+  "video": "media/v-20261231-192210.mp4",
+  "poster": "media/v-20261231-192210.jpg",
+  "added": "2026-12-31T17:23:33Z",
+  "source_md5": "0863d27d563ec1e03b2c4747a9789012"
+ },
+ {
   "id": "kings-1-ch-2-3",
   "title": "מלכים א׳: פרקים ב׳ ו-ג׳",
   "category": "בית ספר",

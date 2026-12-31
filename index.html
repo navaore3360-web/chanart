@@ -887,7 +887,7 @@ if(rm||seen||/[?&]nointro/.test(location.search))document.documentElement.classL
   const grid = $('#grid');
   const fmt = s => { s = Math.round(s || 0); return Math.floor(s / 60) + ':' + String(s % 60).padStart(2, '0'); };
   const isNew = d => d && (Date.now() - new Date(d).getTime()) < 14 * 864e5;
-  const CATS = ['בית ספר', 'אתר בחנים', 'סרטוני שיווק', 'משפחה', 'בית כנסת, בית חב״ד ושליחות', 'CHANART', 'סרטונים Chat GPT', 'קולאור', 'פודקסתניא', 'שורה אחרונה', 'למד', 'שונה'];
+  const CATS = ['בית ספר', 'אתר בחנים', 'סרטוני שיווק', 'משפחה', 'בית כנסת, בית חב״ד ושליחות', 'CHANART', 'סרטונים Chat GPT', 'קולאור', 'פודקסתניא', 'שורה אחרונה', 'למד', 'אותי־לי', 'שונה'];
   const catOf = v => CATS.includes(v.category) ? v.category : 'שונה';
 
   function renderGrid() {
